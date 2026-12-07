@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  /* Deep travel teal + sunset coral on the Caamo family's warm cream.
+     Distinct from RentalRights' navy/amber and AskEmAll's terracotta. */
+  --color-deep: #0d4f5c;
+  --color-deep-dark: #093a45;
+  --color-deep-soft: #e2efec;
+  --color-accent: #e4572e;
+  --color-accent-dark: #bc421e;
+  --color-accent-soft: #fdeee6;
+  --color-ink: #22332f;
+  --color-muted: #5d7169;
+  --color-line: #e6ddcb;
+  --color-bg: #faf6ee;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: var(--font-source-serif), Georgia, "Times New Roman", serif;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}

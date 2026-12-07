@@ -1,0 +1,169 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import {
+  ADVISORY_LABELS,
+  CHECKED,
+  COUNTRIES,
+  getCountry,
+} from "@/lib/travel";
+
+export function generateStaticParams() {
+  return COUNTRIES.map((c) => ({ slug: c.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const country = getCountry(slug);
+  if (!country) return {};
+  return {
+    title: `${country.name} for Canadians: advisory, entry rules, vaccines, insurance — travelrights.ca`,
+    description: `Canada's official advisory for ${country.name}: Level ${country.advisoryLevel} of 4 — ${ADVISORY_LABELS[country.advisoryLevel]}. Entry requirements for Canadian passport holders, vaccination notes and the insurance angle. Checked ${CHECKED} against travel.gc.ca.`,
+  };
+}
+
+const LEVEL_STYLES: Record<number, string> = {
+  1: "bg-emerald-100 text-emerald-900",
+  2: "bg-amber-100 text-amber-900",
+  3: "bg-orange-200 text-orange-950",
+  4: "bg-red-200 text-red-950",
+};
+
+export default async function CountryPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const country = getCountry(slug);
+  if (!country) notFound();
+
+  return (
+    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+      <p className="text-sm">
+        <Link href="/countries" className="font-bold text-accent-dark hover:text-deep">
+          ← All country guides
+        </Link>
+      </p>
+      <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-deep">
+        {country.name} for Canadians
+      </h1>
+      <p className="mt-2 max-w-2xl text-muted">
+        {country.region} · Advisory checked {CHECKED} against the
+        Government of Canada&apos;s official travel advice.
+      </p>
+
+      {/* Advisory */}
+      <section className="mt-8 rounded-2xl border border-line bg-white p-6 sm:p-7">
+        <div className="flex flex-wrap items-center gap-3">
+          <span
+            className={`rounded-full px-3 py-1.5 text-sm font-bold ${LEVEL_STYLES[country.advisoryLevel]}`}
+          >
+            Level {country.advisoryLevel} of 4
+          </span>
+          <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+            {ADVISORY_LABELS[country.advisoryLevel]}
+            {country.regionalAdvisories ? " (with regional advisories)" : ""}
+          </h2>
+        </div>
+        <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink/90">
+          {country.advisoryNote}
+        </p>
+        <p className="mt-3 text-sm text-muted">
+          This is Canada&apos;s official rating, not ours. It can change
+          at any time — read the full advisory, including regional detail,
+          on the official page before you travel.
+        </p>
+      </section>
+
+      <div className="mt-6 grid gap-4 lg:grid-cols-2">
+        {/* Entry */}
+        <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">
+          <h2 className="font-display text-xl font-bold tracking-tight text-deep">
+            Entering {country.name}
+          </h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-ink/90">
+            {country.entry.map((item, i) => (
+              <li key={i}>{item}</li>
+            ))}
+          </ul>
+        </section>
+
+        {/* Health */}
+        <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">
+          <h2 className="font-display text-xl font-bold tracking-tight text-deep">
+            Health and vaccinations
+          </h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-ink/90">
+            {country.health.map((item, i) => (
+              <li key={i}>{item}</li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm text-muted">
+            Recommendations depend on your itinerary and health history —
+            a travel health clinic can advise on your specific trip. This
+            page never gives personal medical advice.
+          </p>
+        </section>
+      </div>
+
+      {/* Insurance */}
+      <section className="mt-6 rounded-2xl border border-line bg-deep-soft/50 p-6 sm:p-7">
+        <h2 className="font-display text-xl font-bold tracking-tight text-deep">
+          The insurance angle
+        </h2>
+        <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-ink/90">
+          {country.insurance}
+        </p>
+        <p className="mt-3 text-sm">
+          <Link
+            href="/travel-insurance"
+            className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+          >
+            Run the insurance check for your trip →
+          </Link>
+        </p>
+      </section>
+
+      {/* Official source + related */}
+      <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+        <h2 className="font-display text-xl font-bold tracking-tight text-deep">
+          Before you go
+        </h2>
+        <ul className="mt-3 space-y-2 text-[15px] leading-relaxed">
+          <li>
+            <a
+              className="font-semibold text-deep underline underline-offset-2"
+              href={country.officialUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Official Government of Canada advice for {country.name} (travel.gc.ca)
+            </a>{" "}
+            — the source for this page, and the one to re-check before you fly.
+          </li>
+          <li>
+            <Link className="font-semibold text-deep underline underline-offset-2" href="/passport">
+              Check your passport timing
+            </Link>{" "}
+            — many countries and airlines want validity beyond your return date.
+          </li>
+          <li>
+            <Link className="font-semibold text-deep underline underline-offset-2" href="/lost-passport-abroad">
+              Save the lost-passport emergency guide
+            </Link>{" "}
+            — the page you hope you never open, on the phone you&apos;ll have with you.
+          </li>
+        </ul>
+        <p className="mt-4 text-sm text-muted">
+          Advisory checked {CHECKED}. General information, not legal or
+          medical advice.
+        </p>
+      </section>
+    </div>
+  );
+}

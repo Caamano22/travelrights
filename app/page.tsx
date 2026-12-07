@@ -54,7 +54,7 @@ const TOOLS = [
     icon: IconGlobe,
     title: "Country guides",
     blurb:
-      "The official Canadian advisory level, entry rules, vaccination notes and the insurance angle for the ten destinations Canadians visit most.",
+      "The official Canadian advisory level, entry rules, vaccination notes and the insurance angle for 31 destinations Canadians visit most.",
   },
 ];
 

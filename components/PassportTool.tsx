@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { VideoPlayer } from "@/components/VideoPlayer";
 import {
   PASSPORT_FEES,
   PASSPORT_STANDARDS,
@@ -225,6 +226,38 @@ export function PassportTool() {
         get the route: where to apply, how long it takes, what it costs
         and what to bring.
       </p>
+
+      {/* Watch: the 40-second version */}
+      <section className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+          Watch: Passport expired and your trip is in 2 weeks?
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/passport-timing.mp4"
+            poster="/videos/passport-timing-poster.jpg"
+            label="Video: Passport expired and your trip is in 2 weeks?"
+          />
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          The timing ladder is shorter than most people think. Apply in
+          person at a passport office and the standard is{" "}
+          {PASSPORT_STANDARDS.inPersonOffice}; by mail it&apos;s{" "}
+          {PASSPORT_STANDARDS.mailOrOnline}. Travelling sooner? Express
+          pickup takes {PASSPORT_STANDARDS.express.toLowerCase()} and adds{" "}
+          {formatCAD(F.expressPickup)}; urgent pickup — by the end of the
+          next business day — adds {formatCAD(F.urgentPickup)}. Pick your
+          situation below and get the route.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </section>
 
       <div className="mt-8 grid gap-2 sm:grid-cols-2 lg:grid-cols-4" role="group" aria-label="Your situation">
         {SITUATIONS.map((s) => (

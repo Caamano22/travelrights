@@ -42,6 +42,17 @@ const VIDEOS = [
     ctaHref: "/baggage",
     ctaLabel: "Open the baggage rights tool",
   },
+  {
+    slug: "passport-timing",
+    title: "Passport expired and your trip is in 2 weeks?",
+    description:
+      "Canadian passport timing is a ladder. Apply in person at a passport office and the standard is 10 business days; by mail it's 20 business days. Travelling in about 1–2 weeks? Express pickup takes 2 to 9 business days and adds $50. Flying in the next few days? Urgent pickup gets it by the end of the next business day and adds $125.75 — you'll need proof of travel. The finder matches your situation to the route.",
+    duration: "0:40",
+    src: "/videos/passport-timing.mp4",
+    poster: "/videos/passport-timing-poster.jpg",
+    ctaHref: "/passport",
+    ctaLabel: "Open the passport situation finder",
+  },
 ];
 
 export default function VideosPage() {

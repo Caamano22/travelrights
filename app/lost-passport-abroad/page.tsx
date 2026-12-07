@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { LostPassportChecklist } from "@/components/LostPassportChecklist";
+import { VideoPlayer } from "@/components/VideoPlayer";
 import { IconPhone } from "@/components/icons";
 import {
   CHECKED,
@@ -42,6 +44,36 @@ export default function LostPassportAbroadPage() {
         and there is a well-worn path home. Work through the steps in
         order — tap each one as you finish it.
       </p>
+
+      {/* Watch: the 40-second version */}
+      <section className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+          Watch: Lost your passport abroad? Do this, in order
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/lost-passport-abroad.mp4"
+            poster="/videos/lost-passport-abroad-poster.jpg"
+            label="Video: Lost your passport abroad? Do this, in order"
+          />
+          <p className="mt-2 text-center text-xs text-muted">
+            AI-generated video
+          </p>
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          Report it to the local police, call Canada&apos;s 24/7 emergency
+          line collect, and apply at the nearest Canadian office for a
+          temporary passport or emergency travel document.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </section>
 
       {/* Emergency contact card */}
       <div className="mt-8 rounded-2xl border-2 border-accent bg-accent-soft p-6 sm:p-7">

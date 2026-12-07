@@ -7,6 +7,7 @@ const NAV = [
   { href: "/passport", label: "Passport finder" },
   { href: "/countries", label: "Country guides" },
   { href: "/travel-insurance", label: "Insurance check" },
+  { href: "/videos", label: "Videos" },
 ];
 
 export function Header() {

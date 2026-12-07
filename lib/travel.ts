@@ -386,6 +386,8 @@ export interface Country {
   advisoryLevel: AdvisoryLevel;
   /** True when travel.gc.ca attaches regional advisories to the country. */
   regionalAdvisories?: boolean;
+  /** The official page's own "Last updated" date, when recorded. */
+  officialUpdated?: string;
   /** One or two sentences on what drives the advisory level. */
   advisoryNote: string;
   /** Entry facts for Canadian passport holders, verified on travel.gc.ca. */
@@ -600,6 +602,469 @@ export const COUNTRIES: Country[] = [
     insurance:
       "Recommended. Japanese medical care is excellent but visitors pay the full cost, and language barriers make a policy with a 24/7 assistance line genuinely useful. Your provincial plan covers only a small amount abroad.",
     officialUrl: "https://travel.gc.ca/destinations/japan",
+  },
+  {
+    slug: "chile",
+    name: "Chile",
+    region: "South America",
+    advisoryLevel: 2,
+    officialUpdated: "October 19, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to ongoing demonstrations, civil unrest and crime. Petty crime is the everyday risk in the big cities; in the southern Araucanía and Biobío regions, politically motivated violence and a rolling state of emergency call for extra caution.",
+    entry: [
+      "No tourist visa is required. On arrival you receive a tourist card valid for up to 90 days — keep it safe, as you must present it when you leave. An extension of up to 90 more days can be requested online before it expires, for a fee.",
+      "Your passport must be valid for the duration of your stay.",
+      "You may be asked to show proof of sufficient funds — visitors are expected to have at least US$46 per day available.",
+      "Heading to Easter Island (Rapa Nui)? Stays are limited to 30 consecutive days, and you need a round-trip ticket, a reservation at authorised accommodation and the completed Rapa Nui Entry Form.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis A and hepatitis B vaccination is recommended for all travellers, and routine vaccinations should be up to date.",
+      "Dengue is a risk in parts of Chile and there is no dengue vaccine available in Canada — mosquito-bite prevention is the protection.",
+    ],
+    insurance:
+      "Recommended. Private clinics in Santiago are good but you pay as you go, and your provincial plan covers only a small fraction abroad. If your trip includes remote areas — Easter Island above all — make sure the policy includes medical evacuation.",
+    officialUrl: "https://travel.gc.ca/destinations/chile",
+  },
+  {
+    slug: "thailand",
+    name: "Thailand",
+    region: "Asia",
+    advisoryLevel: 2,
+    regionalAdvisories: true,
+    officialUpdated: "October 13, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to ongoing political tensions and sporadic demonstrations in Bangkok and elsewhere in the country. Two areas carry Canada's strongest warning: avoid all travel within 50 km of the Cambodia border, and to the southern provinces of Narathiwat, Pattani, Yala and southern Songkhla.",
+    entry: [
+      "No tourist visa is required for stays of up to 30 days — you receive a 30-day visa exemption on arrival, extendable at an immigration office for up to 30 more days at the officer's discretion.",
+      "Your passport must be valid at least 6 months on entry.",
+      "All travellers must complete Thailand's Digital Arrival Card online before arriving — it applies at every point of entry, by air, land or sea.",
+      "Make sure you get an entry stamp; the date on it sets how long you may stay. You may be asked for a return or onward ticket and proof of sufficient funds.",
+    ],
+    health: [
+      "No vaccinations are required for entry when arriving from Canada — yellow fever proof is required only if you are coming from, or have transited through, a country where yellow fever occurs. Hepatitis A and hepatitis B vaccination is recommended for all travellers.",
+      "Dengue is a risk and there is no dengue vaccine available in Canada. Malaria is a risk in certain areas and seasons — a travel clinic can advise whether antimalarials fit your itinerary.",
+      "Rabies is present, carried by dogs and other animals — be careful around street dogs and monkeys.",
+    ],
+    insurance:
+      "Recommended — and check the map in the fine print. Private hospitals in Bangkok and the resort areas are excellent but bill at international prices, and most policies exclude the 'avoid all travel' regions outright. Medical evacuation coverage is the clause that matters if you're island-hopping.",
+    officialUrl: "https://travel.gc.ca/destinations/thailand",
+  },
+  {
+    slug: "greece",
+    name: "Greece",
+    region: "Europe",
+    advisoryLevel: 1,
+    officialUpdated: "October 5, 2026",
+    advisoryNote:
+      "Canada's lowest advisory level, with no specific threat attached. The realistic risks are the ordinary European ones: pickpockets around Athens' tourist sites and metro, and frequent strikes and demonstrations that can disrupt transport.",
+    entry: [
+      "No visa is required for short stays. Greece is in the Schengen area: Canadians can spend up to 90 days in any 180-day period across the whole Schengen area — days in other Schengen countries count on the same clock.",
+      "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+      "The EU's ETIAS travel authorisation is coming, but applications are not yet open — apply only through the official EU website once it launches, and beware copycat sites. The new Entry/Exit System records your entry automatically; there is nothing to do before you travel.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis B vaccination is recommended for all travellers, and routine vaccinations should be up to date.",
+      "Malaria transmission is limited and the risk to travellers is very low — antimalarials are not recommended for most visitors.",
+    ],
+    insurance:
+      "Recommended. Emergency care will treat you, but visitors can be billed and your provincial plan reimburses only a small amount. Island trips make the evacuation clause worth having — serious cases are moved to Athens or home.",
+    officialUrl: "https://travel.gc.ca/destinations/greece",
+  },
+  {
+    slug: "portugal",
+    name: "Portugal",
+    region: "Europe",
+    advisoryLevel: 1,
+    officialUpdated: "August 11, 2026",
+    advisoryNote:
+      "Canada's lowest advisory level. Portugal's risks are the everyday ones: pickpocketing in Lisbon and Porto's tourist areas and trams, vehicle break-ins targeting rental cars, and powerful Atlantic currents at the beaches.",
+    entry: [
+      "No visa is required for short stays. Portugal is in the Schengen area: Canadians can spend up to 90 days in any 180-day period across the whole Schengen area — days in other Schengen countries count on the same clock.",
+      "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+      "The EU's ETIAS travel authorisation is coming, but applications are not yet open — apply only through the official EU website once it launches. Officials may ask for a return or onward ticket and proof of sufficient funds.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis B vaccination is recommended for all travellers, and routine vaccinations should be up to date.",
+    ],
+    insurance:
+      "Recommended. Public hospitals handle emergencies, but visitors can face bills and your provincial plan covers only a small fraction abroad. A basic policy is inexpensive for Portugal — the part that matters is medical evacuation and repatriation.",
+    officialUrl: "https://travel.gc.ca/destinations/portugal",
+  },
+  {
+    slug: "costa-rica",
+    name: "Costa Rica",
+    region: "Central America",
+    advisoryLevel: 2,
+    officialUpdated: "November 16, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to crime. Petty theft — passport theft especially — is extremely common, and violent crime, while mostly gang- and drug-related, is most frequent in Alajuela, Limón, Puntarenas and San José provinces.",
+    entry: [
+      "No tourist visa is required for stays of up to 180 days, but the immigration officer decides your actual length of stay on entry — check what your entry stamp says.",
+      "Your passport must be valid for the duration of your stay.",
+      "You must obtain an entry stamp, and officials will ask to see a return or onward ticket and proof of sufficient funds.",
+    ],
+    health: [
+      "No vaccinations are required for entry when arriving from Canada — yellow fever proof is required only if you are coming from a country where yellow fever occurs. Hepatitis A and hepatitis B vaccination is recommended for all travellers.",
+      "Dengue is a risk and there is no dengue vaccine available in Canada. Malaria is a risk in certain areas and seasons — a travel clinic can advise whether antimalarials fit your itinerary.",
+    ],
+    insurance:
+      "Recommended. Private care around San José is good and priced for visitors; outside the capital, serious cases may need evacuation. Confirm your policy covers the adventure activities Costa Rica is known for — many exclude them by default.",
+    officialUrl: "https://travel.gc.ca/destinations/costa-rica",
+  },
+  {
+    slug: "peru",
+    name: "Peru",
+    region: "South America",
+    advisoryLevel: 2,
+    regionalAdvisories: true,
+    officialUpdated: "November 6, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to high levels of crime, as well as social conflicts and strikes that may occur across the country. Several areas are rated higher still: Canada says avoid all travel to the VRAEM region, and avoid non-essential travel in the Upper Huallaga valley and within 20 km of the Colombia and Ecuador borders.",
+    entry: [
+      "No tourist visa is required for a stay of less than 90 days per 365-day period.",
+      "Your passport must be valid for at least 6 months after the date of your arrival in Peru.",
+      "Enter only at official checkpoints and register your entry — if you enter by land, make sure you get an entry stamp (international airports keep digital records instead). Officials may ask for a return or onward ticket, proof of accommodation and proof of funds.",
+      "Overstaying is a criminal offence, with a fine charged per day and payable when you leave.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis A and hepatitis B vaccination is recommended for all travellers, and yellow fever vaccination is recommended depending on your itinerary — there is a risk of yellow fever in Peru.",
+      "Malaria and dengue are risks in certain areas — bite prevention matters, and a travel clinic can advise on antimalarials.",
+      "Altitude is a real risk: Cusco, Puno, Lake Titicaca and the Colca Canyon are all at 2,500 m or more, and altitude illness can be life-threatening. Build in time to acclimatize.",
+    ],
+    insurance:
+      "Recommended. The combination that matters here is altitude and distance — illness at altitude in the Andes can mean an evacuation, and strikes or roadblocks can strand you far from a major hospital. If you're trekking, check the policy covers high-altitude activity.",
+    officialUrl: "https://travel.gc.ca/destinations/peru",
+  },
+  {
+    slug: "australia",
+    name: "Australia",
+    region: "Oceania",
+    advisoryLevel: 1,
+    officialUpdated: "October 14, 2026",
+    advisoryNote:
+      "Canada's lowest advisory level. Australia's risks are mostly natural — dangerous surf and riptides, sharks, crocodiles and jellyfish in certain areas, bushfires in the October–April season — plus petty crime in the larger cities.",
+    entry: [
+      "No tourist visa is required for stays of up to 90 days — but you must hold an Electronic Travel Authority (ETA) before you travel, and travel on the same passport you applied with.",
+      "Your passport must be valid on the day you enter the country.",
+    ],
+    health: [
+      "No vaccinations are required for entry when arriving from Canada — yellow fever proof is required only if you are coming from, or have transited through, a country where yellow fever occurs. Hepatitis B vaccination is recommended for all travellers.",
+      "Dengue is a risk in parts of Australia. Health care is excellent and available throughout the country — but payment is expected at the time of service.",
+    ],
+    insurance:
+      "Recommended. Australian health care is excellent, but as a visitor you pay at the time of service and your provincial plan covers only a small amount. Distances are the other factor — a medical evacuation from the outback is a very expensive flight.",
+    officialUrl: "https://travel.gc.ca/destinations/australia",
+  },
+  {
+    slug: "new-zealand",
+    name: "New Zealand",
+    region: "Oceania",
+    advisoryLevel: 1,
+    officialUpdated: "October 15, 2026",
+    advisoryNote:
+      "Canada's lowest advisory level. The practical risks are petty theft from cars and hotel rooms at tourist spots, dangerous surf and riptides, and fast-changing weather on the trails.",
+    entry: [
+      "No tourist visa is required for stays of up to 90 days — but you must get an NZeTA (New Zealand Electronic Travel Authority) online before you arrive, even if you are only transiting. It is valid for up to 2 years and allows multiple entries.",
+      "You will pay the International Visitor Conservation and Tourism Levy when you request the NZeTA, and you must complete the New Zealand Traveller Declaration (NZTD) before arrival.",
+      "Your passport must be valid for at least 3 months beyond the date you expect to leave. Carry an onward or return ticket and proof of sufficient funds.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis B vaccination is recommended for all travellers, and routine vaccinations should be up to date.",
+      "Health care is good and available throughout the country.",
+    ],
+    insurance:
+      "Recommended. Care is good, but visitors are billed and your provincial plan covers only a small fraction. If you are hiking or doing adventure activities, confirm the policy covers them and includes evacuation from remote areas.",
+    officialUrl: "https://travel.gc.ca/destinations/new-zealand",
+  },
+  {
+    slug: "germany",
+    name: "Germany",
+    region: "Europe",
+    advisoryLevel: 2,
+    officialUpdated: "August 11, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to the threat of terrorism — the rating Canada gives most of Western Europe. Day to day, pickpocketing at transport hubs, tourist sites and Christmas markets is the likelier problem.",
+    entry: [
+      "No visa is required for short stays. Germany is in the Schengen area: Canadians can spend up to 90 days in any 180-day period across the whole Schengen area — days in other Schengen countries count on the same clock.",
+      "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+      "The EU's ETIAS travel authorisation is coming, but applications are not yet open — apply only through the official EU website once it launches. The Entry/Exit System records your entry automatically; there is nothing to do before you travel. Officials may ask for a return or onward ticket and proof of funds.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis B vaccination is recommended for all travellers, and routine vaccinations should be up to date.",
+      "Tick-borne encephalitis is a risk in some forested areas, mainly April to November — the vaccine is not available in Canada, though it may be available in Germany.",
+    ],
+    insurance:
+      "Recommended. German hospitals are excellent, but visitors can be billed and your provincial plan reimburses only a small amount. A basic travel medical policy is inexpensive for a city trip.",
+    officialUrl: "https://travel.gc.ca/destinations/germany",
+  },
+  {
+    slug: "ireland",
+    name: "Ireland",
+    region: "Europe",
+    advisoryLevel: 1,
+    officialUpdated: "November 17, 2026",
+    advisoryNote:
+      "Canada's lowest advisory level. Ireland is in the EU but not in the Schengen area, so it runs on its own 90-day clock. The everyday risks are petty crime in tourist areas and car break-ins, especially around Dublin.",
+    entry: [
+      "No tourist visa is required for stays of up to 90 days. Ireland is not part of the Schengen area, so days in Ireland do not count against a Schengen trip — and vice versa.",
+      "Your passport must be valid for the expected duration of your stay.",
+      "Officials may ask for a return or onward ticket and proof of sufficient funds, and entry can be refused if you cannot show them.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis B vaccination is recommended for all travellers, and routine vaccinations should be up to date.",
+    ],
+    insurance:
+      "Recommended. You will be treated in an emergency, but visitors can be charged and your provincial plan covers only a small amount abroad. For a low-risk destination like Ireland, a basic policy is inexpensive.",
+    officialUrl: "https://travel.gc.ca/destinations/ireland",
+  },
+  {
+    slug: "netherlands",
+    name: "Netherlands",
+    region: "Europe",
+    advisoryLevel: 2,
+    officialUpdated: "August 11, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to the threat of terrorism — the Dutch threat level itself stands at 4 ('substantial') on a scale of 5. In Amsterdam, the likelier problems are pickpockets, a fake plain-clothes police robbery scam, and spiked drinks.",
+    entry: [
+      "No visa is required for short stays. The Netherlands is in the Schengen area: Canadians can spend up to 90 days in any 180-day period across the whole Schengen area — days in other Schengen countries count on the same clock.",
+      "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+      "The EU's ETIAS travel authorisation is coming, but applications are not yet open — apply only through the official EU website once it launches. The Entry/Exit System records your entry automatically; there is nothing to do before you travel. Officials may ask for a return or onward ticket and proof of funds.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis B vaccination is recommended for all travellers, and routine vaccinations should be up to date.",
+      "Tick-borne encephalitis is a risk in some areas, mainly April to November — the vaccine is not available in Canada, though it may be available in the Netherlands.",
+    ],
+    insurance:
+      "Recommended. Dutch health care is excellent, but visitors pay for treatment and your provincial plan covers only a small fraction abroad. A basic policy covers the realistic risks on a city trip.",
+    officialUrl: "https://travel.gc.ca/destinations/netherlands",
+  },
+  {
+    slug: "iceland",
+    name: "Iceland",
+    region: "Europe",
+    advisoryLevel: 1,
+    officialUpdated: "August 11, 2026",
+    advisoryNote:
+      "Canada's lowest advisory level. Iceland's hazards are natural: volcanic eruptions on the Reykjanes Peninsula, near Grindavík and the Blue Lagoon, can recur at any time without warning, and 'sneaker waves' at the southern black-sand beaches have killed visitors.",
+    entry: [
+      "No visa is required for short stays. Iceland is in the Schengen area: Canadians can spend up to 90 days in any 180-day period across the whole Schengen area — days in other Schengen countries count on the same clock.",
+      "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+      "The EU's ETIAS travel authorisation is coming, but applications are not yet open — apply only through the official EU website once it launches. The Entry/Exit System records your entry automatically; there is nothing to do before you travel.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis B vaccination is recommended for all travellers, and routine vaccinations should be up to date.",
+    ],
+    insurance:
+      "Recommended. Care is good but expensive for visitors, and your provincial plan covers only a small amount. If you are touring the highlands or glaciers, evacuation coverage is the clause that matters — distances are long and weather closes roads.",
+    officialUrl: "https://travel.gc.ca/destinations/iceland",
+  },
+  {
+    slug: "vietnam",
+    name: "Vietnam",
+    region: "Asia",
+    advisoryLevel: 1,
+    officialUpdated: "October 19, 2026",
+    advisoryNote:
+      "Canada's lowest advisory level. The risks that stand out are road safety — fatal accidents involving motorcycles are frequent, and the official advice is to avoid riding one — and petty crime, including motorbike bag-snatching in the larger cities. Landmines and unexploded ordnance remain a hazard in Quảng Trị province and along the Laos border.",
+    entry: [
+      "A visa is required. Most Canadians apply online for an e-visa — single or multiple entry, valid for up to 90 days. You can enter only through the port of entry named in your approval notice, and your application details must match your passport exactly; errors can mean denied boarding or refused entry.",
+      "For visits longer than 90 days, get a visa from the nearest Vietnamese embassy before departure.",
+      "Your passport must be valid at least 6 months beyond the date you expect to leave Vietnam.",
+      "Entering at Ho Chi Minh City's Tan Son Nhat Airport? Vietnam encourages a Digital Pre-arrival Form within 3 days of arrival — not mandatory for now, but the official page warns that could change on short notice.",
+      "Your presence must be reported to local authorities on arrival — hotels normally file the declaration for you. Ask for your passport back once check-in is complete.",
+    ],
+    health: [
+      "No vaccinations are required for entry. Hepatitis A and hepatitis B vaccination is recommended for all travellers, and routine vaccinations should be up to date.",
+      "Malaria is a risk in certain areas and seasons — a travel clinic can advise whether antimalarials fit your itinerary. Rabies is present, carried by dogs and other animals.",
+    ],
+    insurance:
+      "Recommended. A medical evacuation from Vietnam is very expensive, and given the road risk — the single biggest danger on the official page — a policy with strong evacuation coverage is the point of buying one here.",
+    officialUrl: "https://travel.gc.ca/destinations/vietnam",
+  },
+  {
+    slug: "philippines",
+    name: "Philippines",
+    region: "Asia",
+    advisoryLevel: 2,
+    regionalAdvisories: true,
+    officialUpdated: "October 15, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to crime, terrorism and kidnapping. Mindanao is where the rating hardens: Canada says avoid all travel to western Mindanao, and avoid non-essential travel to central and eastern Mindanao.",
+    entry: [
+      "No tourist visa is required for stays of up to 30 days. Any extension must be authorised before your 30 days run out.",
+      "Your passport must be valid at least 6 months beyond the date you expect to leave the Philippines.",
+      "All travellers must register their entry and exit in the Philippines eTravel System within 72 hours before travel.",
+      "Officials may ask to see a return or onward ticket.",
+    ],
+    health: [
+      "No vaccinations are required for entry when arriving from Canada — yellow fever proof is required only if you are coming from, or have transited through, a country where yellow fever occurs. Hepatitis A and hepatitis B vaccination is recommended for all travellers.",
+      "Dengue is a risk and there is no dengue vaccine available in Canada. Malaria is a risk in certain areas — a travel clinic can advise on antimalarials. Rabies is present.",
+    ],
+    insurance:
+      "Recommended — with the regional detail checked. Private hospitals in Manila are good, but island travel can put you a long way from a hospital, and most policies will not cover you in the parts of Mindanao Canada says to avoid entirely. Make sure evacuation is included.",
+    officialUrl: "https://travel.gc.ca/destinations/philippines",
+  },
+  {
+    slug: "indonesia",
+    name: "Indonesia",
+    region: "Asia",
+    advisoryLevel: 2,
+    regionalAdvisories: true,
+    officialUpdated: "November 4, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to political and social tensions and the threat of terrorism throughout the country. Canada says avoid non-essential travel to Indonesian Papua — except the Raja Ampat islands and the city of Sorong — because of regular violent incidents and kidnapping threats. One more warning from the official page: deaths from methanol-adulterated alcohol have occurred in tourist areas including Bali, Lombok and the Gili Islands.",
+    entry: [
+      "A tourist visa is required — with a regular Canadian passport, you may obtain one in advance or on arrival at select points of entry. A round-trip or onward ticket is required for all types of visas.",
+      "Your passport must be valid for at least 6 months beyond the date of entry and contain at least one blank page.",
+      "The All Indonesia Declaration Form is mandatory — complete it before check-in, up to 72 hours before arrival, and save the QR code to show immigration and customs on arrival.",
+      "Entering Bali? The Love Bali Tourist Levy applies on top of visa fees, paid directly through the levy's own website.",
+    ],
+    health: [
+      "No vaccinations are required for entry when arriving from Canada — yellow fever proof is required only if you are coming from a country where yellow fever occurs. Hepatitis A and hepatitis B vaccination is recommended for all travellers.",
+      "Dengue is a risk and there is no dengue vaccine available in Canada. Malaria is a risk in certain areas, and rabies is present, carried by dogs and other animals.",
+    ],
+    insurance:
+      "Recommended. Private care in Bali and Jakarta is decent, but serious cases are evacuated to Singapore or Australia at very high cost. Scooter accidents are a leading cause of death and serious injury among foreigners — check your policy actually covers riding one.",
+    officialUrl: "https://travel.gc.ca/destinations/indonesia",
+  },
+  {
+    slug: "india",
+    name: "India",
+    region: "Asia",
+    advisoryLevel: 2,
+    regionalAdvisories: true,
+    officialUpdated: "November 6, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to the threat of terrorist attacks throughout the country. The regional warnings are stark: avoid all travel to the Union Territory of Jammu and Kashmir (Ladakh excluded) and to areas within 10 km of the Pakistan border, and avoid non-essential travel to Manipur.",
+    entry: [
+      "A tourist visa is required — there is no visa-free entry for Canadians. On a tourist visa you can stay up to 180 consecutive days, even when the visa's own validity is longer.",
+      "Your passport must be valid for 6 months from the date of entry and contain at least two blank pages.",
+      "Complete the e-Arrival Card online up to 72 hours before arrival, through the Indian Bureau of Immigration website, the Indian Visa portal or the official 'Indian Visa Su-Swagatam' app.",
+      "Officials may ask for a return or onward ticket and proof of sufficient funds. Special permits are required for restricted and protected areas.",
+    ],
+    health: [
+      "No vaccinations are required for entry when arriving from Canada — yellow fever proof is required only if you are coming from, or have transited through, a country where yellow fever occurs. Hepatitis A and hepatitis B vaccination is recommended for all travellers, and typhoid vaccination is recommended for most travellers to India.",
+      "Dengue is a risk and there is no dengue vaccine available in Canada. Malaria is a risk in certain areas — a travel clinic can advise on antimalarials. Rabies is present.",
+      "Trekking above 3,000 m? There is no commercial mountain rescue at that altitude, and altitude illness can be fatal.",
+    ],
+    insurance:
+      "Recommended. Private hospitals in the major cities are good, but care in smaller centres varies and evacuation — including from the mountains — is expensive. And at Level 2 with 'avoid all travel' regions, your policy will not cover the places Canada tells you not to go.",
+    officialUrl: "https://travel.gc.ca/destinations/india",
+  },
+  {
+    slug: "china",
+    name: "China",
+    region: "Asia",
+    advisoryLevel: 2,
+    regionalAdvisories: true,
+    officialUpdated: "November 3, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution. Canada attaches no single 'due to' reason to the headline level, but the page flags arbitrary enforcement of local laws — including exit bans — invasive security measures in Xinjiang, and permit controls for Tibet. One specific area is rated higher: avoid non-essential travel to the flooded section of Road G216 in Gyirong County, near the Nepal border.",
+    entry: [
+      "Until December 31, 2026, Canadian passport holders are included in China's visa-waiver scheme: no tourist visa is required for stays of up to 30 days for eligible travellers. That window closes at the end of 2026 — check the official page before a 2027 trip.",
+      "Your passport must be valid for at least 6 months on entry.",
+      "Expect fingerprints to be taken on entry (travellers aged 14–70), and be ready to show proof of onward travel.",
+      "All foreigners must register where they are staying with the local public security bureau within 24 hours of arrival — hotels normally do this at check-in.",
+      "Tibet requires a Tibet Travel Permit arranged through an accredited agency; unaccompanied private visits are not allowed, and permits can be suspended without notice.",
+    ],
+    health: [
+      "No vaccinations are required for entry when arriving from Canada — yellow fever proof is required only if you are coming from, or have transited through, a country where yellow fever occurs. Hepatitis A and hepatitis B vaccination is recommended for all travellers.",
+      "Rabies is present, and dengue occurs. Parts of Tibet, Qinghai, western Sichuan and Xinjiang sit above 3,000 m, where altitude illness is a risk.",
+    ],
+    insurance:
+      "Recommended. Hospitals in the major cities are modern, but visitors pay — often up front — and your provincial plan covers only a small amount. Evacuation from the western regions is a long, expensive flight; make sure it is covered.",
+    officialUrl: "https://travel.gc.ca/destinations/china",
+  },
+  {
+    slug: "brazil",
+    name: "Brazil",
+    region: "South America",
+    advisoryLevel: 2,
+    regionalAdvisories: true,
+    officialUpdated: "October 26, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to high crime rates and regular incidents of gang-related and other violence in urban areas. Canada says avoid all travel to Rio de Janeiro's Complexo da Maré and Complexo da Penha favela complexes, and avoid non-essential travel within 20 km of most land borders — 50 km for the Venezuela border.",
+    entry: [
+      "A tourist visa is required — the official page links Canadians to Brazil's eVisa system (run by VFS Global), so apply before you travel.",
+      "Your passport must be valid for the duration of your stay.",
+      "If you intend to stay more than 90 days, obtain an extension from the Federal Police before your authorised stay expires. Officials may ask for a return or onward ticket and proof of sufficient funds.",
+    ],
+    health: [
+      "No proof of vaccination is required to enter, but yellow fever is a risk in Brazil and vaccination is recommended depending on your itinerary. Hepatitis A and hepatitis B vaccination is recommended for all travellers.",
+      "Malaria is a risk in certain areas and seasons. Dengue and chikungunya also circulate — bite prevention matters, and there is no dengue vaccine available in Canada.",
+    ],
+    insurance:
+      "Recommended. Private hospitals in São Paulo and Rio are good and expensive; public care is stretched. Check that your policy covers emergency care and evacuation — and remember it will not cover the favela areas Canada says to avoid entirely.",
+    officialUrl: "https://travel.gc.ca/destinations/brazil",
+  },
+  {
+    slug: "argentina",
+    name: "Argentina",
+    region: "South America",
+    advisoryLevel: 1,
+    regionalAdvisories: true,
+    officialUpdated: "October 14, 2026",
+    advisoryNote:
+      "Canada's lowest advisory level overall — but with two regional upgrades: exercise a high degree of caution in the Greater Metropolitan Area of Buenos Aires due to crime, including petty crime and muggings, and in Rosario due to an increase in homicides linked to drug-related organized crime.",
+    entry: [
+      "No tourist visa is required. Your passport must be valid for the expected duration of your stay.",
+      "Expect biometric checks — digital fingerprints and a digital photograph — on entry and on exit.",
+      "Officials may ask to see a return or onward ticket and proof of sufficient funds.",
+    ],
+    health: [
+      "No proof of vaccination is required to enter. Yellow fever is a risk in parts of Argentina and vaccination is recommended depending on your itinerary. Hepatitis A and hepatitis B vaccination is recommended for all travellers.",
+      "Dengue is present — mosquito-bite prevention matters, and there is no dengue vaccine available in Canada.",
+    ],
+    insurance:
+      "Recommended. Private care in Buenos Aires is good and can be surprisingly expensive for visitors, while your provincial plan covers only a small fraction of costs abroad.",
+    officialUrl: "https://travel.gc.ca/destinations/argentina",
+  },
+  {
+    slug: "colombia",
+    name: "Colombia",
+    region: "South America",
+    advisoryLevel: 2,
+    regionalAdvisories: true,
+    officialUpdated: "November 2, 2026",
+    advisoryNote:
+      "Exercise a high degree of caution due to high levels of crime. The regional map is the real story: Canada says avoid all travel to a long list of border regions where illegal armed groups operate — including Arauca, much of Chocó and areas within 50 km of the Venezuela border — and avoid non-essential travel to several more departments.",
+    entry: [
+      "No tourist visa is required for stays of up to 90 days. The immigration officer sets your actual length of stay on arrival; stays can be extended to a maximum of 180 days per calendar year.",
+      "Your passport must be valid for the duration of your stay.",
+      "Complete the free Check-Mig electronic immigration form between 72 hours and 1 hour before your flight — it also applies to land, river and sea crossings.",
+      "You must pay an entry fee on arrival; it is updated annually and can be paid by card on arrival or online in advance, and some travellers are exempt — including those whose destination is San Andrés or Providencia. Entering by land, make sure you get an entry stamp: a missing stamp means a fine.",
+    ],
+    health: [
+      "Hepatitis A and hepatitis B vaccination is recommended for all travellers. Yellow fever is a risk in Colombia — vaccination is recommended depending on your itinerary, and proof of vaccination is required if you are arriving from Angola, Brazil, the Democratic Republic of the Congo or Uganda, including airport transits there.",
+      "Malaria and dengue are risks in certain areas. Rabies is common, and treatment may be limited or unavailable locally.",
+      "Bogotá sits at 2,600 m above sea level — altitude illness is a genuine risk in your first days.",
+    ],
+    insurance:
+      "Recommended — and this is a destination where the fine print decides. Policies generally will not cover you in the 'avoid all travel' border regions, and a scopolamine drugging is a medical emergency as much as a crime. Evacuation coverage matters once you are outside the big cities.",
+    officialUrl: "https://travel.gc.ca/destinations/colombia",
+  },
+  {
+    slug: "panama",
+    name: "Panama",
+    region: "Central America",
+    advisoryLevel: 1,
+    regionalAdvisories: true,
+    officialUpdated: "October 16, 2026",
+    advisoryNote:
+      "Canada's lowest advisory level overall — with regional upgrades that matter: exercise a high degree of caution in Colón Province and several named Panama City townships due to high levels of crime, and avoid all travel to the areas south of Metetí in the Darién and along the Mosquito Gulf.",
+    entry: [
+      "No tourist visa is required for stays of up to 180 days. To renew as a tourist you would have to leave the country for at least 30 days.",
+      "Your passport must be valid for at least 3 months beyond the date you expect to leave Panama.",
+      "Make sure you get an entry stamp — a missing stamp carries a US$1,000 fine. You will also register biometrics (fingerprints and a facial scan) at the port of entry.",
+      "You are required to have the equivalent of US$500 or a credit card when entering, and immigration may ask for a return or onward ticket and proof of sufficient funds.",
+    ],
+    health: [
+      "Hepatitis A and hepatitis B vaccination is recommended for all travellers. Yellow fever is a risk in Panama — vaccination is recommended depending on your itinerary, and proof is required if you are coming from a country where yellow fever occurs.",
+      "Malaria is a risk in certain areas, and dengue and chikungunya also circulate — mosquito-bite prevention is the baseline protection.",
+    ],
+    insurance:
+      "Recommended. Panama City has good private hospitals that bill accordingly, and your provincial plan covers only a small amount. If your plans point toward the Darién or the Mosquito Gulf, no policy fixes the problem — Canada says do not go.",
+    officialUrl: "https://travel.gc.ca/destinations/panama",
   },
 ];
 

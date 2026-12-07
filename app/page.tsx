@@ -172,6 +172,14 @@ export default function HomePage() {
             Government of Canada advisory level, entry rules and health
             notes — checked {CHECKED}.
           </p>
+          <p className="mt-3 text-[15px]">
+            <Link
+              href="/countries#advisory-checker"
+              className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+            >
+              Not sure of the rating? Run the advisory checker →
+            </Link>
+          </p>
           <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {COUNTRIES.map((c) => (
               <Link

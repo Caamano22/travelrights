@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ADVISORY_LABELS, CHECKED, COUNTRIES } from "@/lib/travel";
+import { AdvisoryChecker } from "@/components/AdvisoryChecker";
 
 export const metadata: Metadata = {
   title: "Country guides for Canadians — travelrights.ca",
@@ -28,6 +29,9 @@ export default function CountriesPage() {
         Canada&apos;s, checked {CHECKED} — conditions change, so confirm on
         the official page before you book and again before you fly.
       </p>
+      <div className="mt-8">
+        <AdvisoryChecker />
+      </div>
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
         {COUNTRIES.map((c) => (
           <Link

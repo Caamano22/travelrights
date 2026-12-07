@@ -115,6 +115,44 @@ export default async function CountryPage({
         </section>
       )}
 
+      {slug === "mexico" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: Mexico travel check — the entry receipt most tourists
+              lose
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-mexico.mp4"
+                poster="/videos/country-mexico-poster.jpg"
+                label="Video: Mexico travel check — the entry receipt most tourists lose"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Canada&apos;s official advice for Mexico is Level 2 of 4 —
+              exercise a high degree of caution — with stronger regional
+              advisories for specific states, so check the detail for
+              where you are actually going; the resort corridors most
+              Canadians visit are not the whole country. Flying in, you
+              complete the digital FMMD form on arrival and get a passport
+              stamp or e-gate receipt showing how many days you may stay.
+              Keep it: that receipt is your proof of legal status, and
+              replacing it costs money and time. And dengue is present,
+              with no vaccine available in Canada — mosquito-bite
+              prevention is the protection. The full country check is on
+              this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}
         <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">

@@ -75,6 +75,17 @@ const VIDEOS = [
     ctaHref: "/country/cuba",
     ctaLabel: "See the full Cuba country check",
   },
+  {
+    slug: "country-mexico",
+    title: "Mexico travel check: the entry receipt most tourists lose",
+    description:
+      "Canada's official advisory for Mexico is Level 2 of 4 — exercise a high degree of caution — with stronger regional advisories for specific states, so the resort corridors most Canadians visit are not the whole story. No tourist visa is needed for stays of up to 180 days, but flying in you complete the digital FMMD form on arrival and get a passport stamp or e-gate receipt showing how many days you may stay. Download it and keep it with you: it is your proof of legal status, and replacing it costs money and time. Dengue is present and there is no dengue vaccine available in Canada — mosquito-bite prevention is the protection.",
+    duration: "0:40",
+    src: "/videos/country-mexico.mp4",
+    poster: "/videos/country-mexico-poster.jpg",
+    ctaHref: "/country/mexico",
+    ctaLabel: "See the full Mexico country check",
+  },
 ];
 
 export default function VideosPage() {

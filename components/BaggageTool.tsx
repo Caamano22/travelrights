@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { VideoPlayer } from "@/components/VideoPlayer";
 import { BAGGAGE } from "@/lib/travel";
 
 type Situation = "damaged" | "delayed" | "lost";
@@ -124,6 +126,36 @@ export function BaggageTool() {
         are short. Tell us what happened and we&apos;ll show the clock
         you&apos;re on.
       </p>
+
+      {/* Watch: the 40-second version */}
+      <section className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+          Watch: Your bag is missing? These deadlines decide your claim
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/baggage-rights.mp4"
+            poster="/videos/baggage-rights-poster.jpg"
+            label="Video: Your bag is missing? These deadlines decide your claim"
+          />
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          Under the Montreal Convention, you have 7 days to complain in
+          writing about a damaged bag and 21 days for a delayed one — and a
+          bag still missing after 21 days can be treated as lost. The
+          airline&apos;s liability is capped at 1,519 SDR per passenger,
+          roughly $2,800 CAD. Tell the checker below what happened and see
+          the clock you&apos;re on.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </section>
 
       <div className="mt-8 grid gap-2 sm:grid-cols-3" role="group" aria-label="What happened">
         {SITUATIONS.map((s) => (

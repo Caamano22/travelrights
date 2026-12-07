@@ -31,6 +31,17 @@ const VIDEOS = [
     ctaHref: "/flight-compensation",
     ctaLabel: "Open the flight compensation checker",
   },
+  {
+    slug: "baggage-rights",
+    title: "Your bag is missing? These deadlines decide your claim",
+    description:
+      "Under the Montreal Convention, the deadlines are short: 7 days to complain in writing about a damaged bag, 21 days for a delayed one — and a bag still missing after 21 days can be treated as lost. The airline's liability for a lost bag and its contents is capped at 1,519 SDR per passenger, roughly $2,800 CAD. Miss the written-notice deadline and your claim can die with it.",
+    duration: "0:40",
+    src: "/videos/baggage-rights.mp4",
+    poster: "/videos/baggage-rights-poster.jpg",
+    ctaHref: "/baggage",
+    ctaLabel: "Open the baggage rights tool",
+  },
 ];
 
 export default function VideosPage() {

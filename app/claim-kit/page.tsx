@@ -150,6 +150,15 @@ async function KitPanel() {
             come from the same verified rules as the free checkers.
             Nothing you type is sent or stored anywhere.
           </p>
+          <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-muted">
+            <b className="text-deep">Keeping your kit:</b> it stays
+            saved in this browser, so you can close this tab and come
+            back any time — no account, no password. It won&apos;t
+            appear on another browser or device, and clearing this
+            browser&apos;s cookies removes it. Every letter can be
+            copied or saved as a PDF, so save the letters you finish
+            and they&apos;re yours to keep for good.
+          </p>
         </div>
         <ClaimKitTool />
       </div>
@@ -214,8 +223,9 @@ async function KitPanel() {
         <p className="mt-4 text-sm text-muted">
           Heads-up: there are no accounts, so the kit unlocks in this
           browser only — it doesn&apos;t follow you to another device,
-          and clearing cookies clears it. General information, not legal
-          advice.
+          and clearing cookies clears it. Every letter you make can be
+          saved as a PDF, so your finished paperwork is yours to keep.
+          General information, not legal advice.
         </p>
       </div>
     </div>

@@ -77,7 +77,9 @@ export function GrantKit({ sessionId }: { sessionId: string }) {
         Heads-up: travelrights.ca has no accounts, so the kit lives in
         this browser — it doesn&apos;t follow you to another device, and
         clearing cookies clears it. There&apos;s no receipt-based way
-        back in yet, so keep this browser if you can.
+        back in yet, so keep this browser if you can. Tip: every letter
+        in the kit can be printed or saved as a PDF — save your finished
+        letters and you keep them whatever happens to this browser.
       </p>
     </div>
   );

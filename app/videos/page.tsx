@@ -64,6 +64,17 @@ const VIDEOS = [
     ctaHref: "/travel-insurance",
     ctaLabel: "Open the travel insurance verdict tool",
   },
+  {
+    slug: "country-cuba",
+    title: "Cuba travel warning: Canada's Level 3 advisory, explained",
+    description:
+      "Canada's official advisory for Cuba is Level 3 of 4 — avoid non-essential travel — because of the ongoing energy and supply crisis, and Canadian airlines suspended their Cuba services in 2026. If you go anyway: proof of health insurance with medical coverage valid in Cuba is mandatory for entry and can be asked for at the border. The old tourist card is gone — you need an eVisa, and if you're travelling via a third country you must apply for it yourself before departure. Every traveller must also complete the D'Viajeros digital entry form within 7 days before arrival and present the QR code on entry.",
+    duration: "0:40",
+    src: "/videos/country-cuba.mp4",
+    poster: "/videos/country-cuba-poster.jpg",
+    ctaHref: "/country/cuba",
+    ctaLabel: "See the full Cuba country check",
+  },
 ];
 
 export default function VideosPage() {

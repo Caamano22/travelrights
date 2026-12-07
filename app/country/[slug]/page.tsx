@@ -7,6 +7,7 @@ import {
   COUNTRIES,
   getCountry,
 } from "@/lib/travel";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 export function generateStaticParams() {
   return COUNTRIES.map((c) => ({ slug: c.slug }));
@@ -79,6 +80,40 @@ export default async function CountryPage({
           on the official page before you travel.
         </p>
       </section>
+
+      {slug === "cuba" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: Cuba travel warning — Canada&apos;s Level 3 advisory,
+              explained
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-cuba.mp4"
+                poster="/videos/country-cuba-poster.jpg"
+                label="Video: Cuba travel warning — Canada's Level 3 advisory, explained"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Canada&apos;s official advice for Cuba is Level 3 of 4 —
+              avoid non-essential travel — because of the ongoing energy
+              and supply crisis. If you go anyway, three things are
+              non-negotiable: proof of medical insurance valid in Cuba
+              (an entry requirement that can be checked at the border),
+              the new eVisa in place of the old tourist card, and the
+              D&apos;Viajeros digital entry form, completed within 7 days
+              before arrival. The full country check is on this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
 
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}

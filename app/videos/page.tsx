@@ -53,6 +53,17 @@ const VIDEOS = [
     ctaHref: "/passport",
     ctaLabel: "Open the passport situation finder",
   },
+  {
+    slug: "travel-insurance",
+    title: "Should you buy travel insurance? The honest answer",
+    description:
+      "Travel insurance is really about one thing: medical. Your provincial health plan covers only a small fraction of care outside Canada, and one night in a US hospital can cost more than your whole trip. Already have a travel credit card or work benefits? Check them first — you may already be covered, and paying twice helps no one. Big non-refundable bookings and no coverage is when you buy.",
+    duration: "0:40",
+    src: "/videos/travel-insurance.mp4",
+    poster: "/videos/travel-insurance-poster.jpg",
+    ctaHref: "/travel-insurance",
+    ctaLabel: "Open the travel insurance verdict tool",
+  },
 ];
 
 export default function VideosPage() {

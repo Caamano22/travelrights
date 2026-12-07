@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { COUNTRIES, type AdvisoryLevel } from "@/lib/travel";
+import { VideoPlayer } from "@/components/VideoPlayer";
 
 type Coverage = "none" | "card" | "employer" | "unsure";
 type Cost = "low" | "mid" | "high";
@@ -75,6 +76,37 @@ export function InsuranceTool() {
         insurance and there are no affiliate links here — just what to
         buy, what you may already have, and what to check.
       </p>
+
+      {/* Watch: the 40-second version */}
+      <section className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+          Watch: Should you buy travel insurance? The honest answer
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/travel-insurance.mp4"
+            poster="/videos/travel-insurance-poster.jpg"
+            label="Video: Should you buy travel insurance? The honest answer"
+          />
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          The honest answer is that travel insurance is really about one
+          thing: medical. Your provincial health plan covers only a small
+          fraction of care outside Canada, and one night in a US hospital
+          can cost more than your whole trip. Already have a travel credit
+          card or work benefits? Check them first — you may already be
+          covered. Big non-refundable bookings and no coverage is when you
+          buy. Answer the five questions below and get the verdict.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </section>
 
       <div className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
         <label className="block">

@@ -26,7 +26,7 @@ const TOOLS = [
     icon: IconSuitcase,
     title: "Baggage rights checker",
     blurb:
-      "Damaged, delayed or lost bag? The Montreal Convention gives you rights up to 1,519 SDR — but the written-notice deadlines are 7 and 21 days. Check yours before it passes.",
+      "Damaged, delayed or lost bag? The Montreal Convention gives you rights up to 1,519 SDR (roughly $2,800 CAD) — but the written-notice deadlines are 7 and 21 days. Check yours before it passes.",
   },
   {
     href: "/passport",

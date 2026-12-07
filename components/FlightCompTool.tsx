@@ -115,9 +115,6 @@ export function FlightCompTool() {
             poster="/videos/flight-compensation-poster.jpg"
             label="Video: Flight delayed in Canada? You could be owed $1,000"
           />
-          <p className="mt-2 text-center text-xs text-muted">
-            AI-generated video
-          </p>
         </div>
         <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
           Under Canada&apos;s APPR, a large airline owes you $400, $700 or

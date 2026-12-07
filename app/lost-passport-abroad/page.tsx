@@ -56,9 +56,6 @@ export default function LostPassportAbroadPage() {
             poster="/videos/lost-passport-abroad-poster.jpg"
             label="Video: Lost your passport abroad? Do this, in order"
           />
-          <p className="mt-2 text-center text-xs text-muted">
-            AI-generated video
-          </p>
         </div>
         <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
           Report it to the local police, call Canada&apos;s 24/7 emergency

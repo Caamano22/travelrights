@@ -215,7 +215,8 @@ export function BaggageTool() {
             For a lost bag, the flight date is what matters: under the
             Montreal Convention, a bag that has been delayed 21 days can
             be treated as lost, and the airline&apos;s liability is capped
-            at {BAGGAGE.capSDR.toLocaleString("en-CA")} SDR per passenger.
+            at {BAGGAGE.capSDR.toLocaleString("en-CA")} SDR per passenger
+            (roughly $2,800 CAD).
           </p>
         )}
       </div>
@@ -255,7 +256,8 @@ export function BaggageTool() {
               reasonable interim essentials — toiletries, basic clothing,
               a phone charger — so keep every receipt. Its total liability
               is capped at {BAGGAGE.capSDR.toLocaleString("en-CA")} SDR
-              per passenger. Once the bag is delivered to you, you have{" "}
+              per passenger (roughly $2,800 CAD, depending on the
+              exchange rate). Once the bag is delivered to you, you have{" "}
               {BAGGAGE.delayNoticeDays} days to complain in writing about
               the delay.
             </p>
@@ -293,6 +295,18 @@ export function BaggageTool() {
             </ol>
           </>
         )}
+        <div className="mt-6 rounded-xl border border-line bg-deep-soft/50 px-4 py-3">
+          <p className="text-sm leading-relaxed text-ink/90">
+            <strong className="font-bold text-deep">What is an SDR?</strong>{" "}
+            SDR stands for Special Drawing Rights — the International
+            Monetary Fund&apos;s unit of account, valued from a basket of
+            major currencies. Treaties use it so limits stay stable
+            worldwide instead of moving with one currency: 1 SDR is
+            roughly CAD $1.87, so the{" "}
+            {BAGGAGE.capSDR.toLocaleString("en-CA")} SDR cap works out to
+            roughly $2,800 CAD, depending on the exchange rate.
+          </p>
+        </div>
         <p className="mt-6 text-sm text-muted">
           Source:{" "}
           <a

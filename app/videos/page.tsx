@@ -1,0 +1,88 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { VideoPlayer } from "@/components/VideoPlayer";
+
+export const metadata: Metadata = {
+  title: "Videos — travelrights.ca",
+  description:
+    "Short videos that explain your travel rights in plain language. Watch what to do in under a minute, then use the tool it points to. General information, not legal advice.",
+};
+
+const VIDEOS = [
+  {
+    slug: "lost-passport-abroad",
+    title: "Lost your passport abroad? Do this, in order",
+    description:
+      "One: report it to the local police and keep the report. Two: call Canada's 24/7 Emergency Watch and Response Centre collect at +1 613 996 8885, or find the nearest Canadian embassy or consulate. Three: apply there for a temporary passport or an emergency travel document — that's the document that gets you home.",
+    duration: "0:40",
+    src: "/videos/lost-passport-abroad.mp4",
+    poster: "/videos/lost-passport-abroad-poster.jpg",
+    ctaHref: "/lost-passport-abroad",
+    ctaLabel: "Open the step-by-step checklist",
+  },
+  {
+    slug: "flight-compensation",
+    title: "Flight delayed in Canada? You could be owed $1,000",
+    description:
+      "Under Canada's Air Passenger Protection Regulations, a large airline owes you $400 for a delay of 3 to 6 hours, $700 for 6 to 9 hours, and $1,000 for 9 hours or more — when the delay is within the airline's control. Claim firms will file for you and keep a big cut of that. Check your own flight in a minute and keep all of it.",
+    duration: "0:40",
+    src: "/videos/flight-compensation.mp4",
+    poster: "/videos/flight-compensation-poster.jpg",
+    ctaHref: "/flight-compensation",
+    ctaLabel: "Open the flight compensation checker",
+  },
+];
+
+export default function VideosPage() {
+  return (
+    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+      <h1 className="font-display text-4xl font-bold tracking-tight text-deep">
+        Videos
+      </h1>
+      <p className="mt-2 max-w-2xl text-muted">
+        Short videos that explain your travel rights in plain language. New
+        ones are added here first.
+      </p>
+      <div className="mt-8 grid gap-4">
+        {VIDEOS.map((v) => (
+          <article
+            key={v.slug}
+            className="rounded-2xl border border-line bg-white p-5 sm:p-6"
+          >
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
+              <div className="mx-auto w-full max-w-[260px] shrink-0 sm:mx-0">
+                <VideoPlayer
+                  src={v.src}
+                  poster={v.poster}
+                  label={`Video: ${v.title}`}
+                />
+              </div>
+              <div>
+                <p className="text-[13px] font-bold uppercase tracking-[0.12em] text-accent-dark">
+                  {v.duration}
+                </p>
+                <h2 className="mt-2 text-xl font-bold text-deep">
+                  {v.title}
+                </h2>
+                <p className="mt-2 text-[15px] leading-relaxed text-muted">
+                  {v.description}
+                </p>
+                <p className="mt-4 text-sm">
+                  <Link
+                    href={v.ctaHref}
+                    className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+                  >
+                    {v.ctaLabel} →
+                  </Link>
+                </p>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+      <p className="mt-6 text-sm text-muted">
+        General information only, not legal advice.
+      </p>
+    </div>
+  );
+}

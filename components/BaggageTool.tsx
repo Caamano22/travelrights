@@ -353,6 +353,23 @@ export function BaggageTool() {
           General information, not legal advice.
         </p>
       </article>
+
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-line bg-deep-soft/50 p-5 sm:p-6">
+        <p className="max-w-xl text-[15px] leading-relaxed text-ink/90">
+          <strong className="font-bold text-deep">
+            Want the claim letter written for you?
+          </strong>{" "}
+          The Claim Kit fills in your details, states the Montreal
+          Convention cap, and computes your notice deadline from your
+          dates. $15, one-time.
+        </p>
+        <Link
+          href="/claim-kit"
+          className="inline-block rounded-full bg-deep px-5 py-2.5 text-sm font-bold text-white hover:bg-deep-dark"
+        >
+          See the claim kit →
+        </Link>
+      </div>
     </div>
   );
 }

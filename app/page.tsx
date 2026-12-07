@@ -47,7 +47,14 @@ const TOOLS = [
     icon: IconShield,
     title: "Should I get travel insurance?",
     blurb:
-      "Five questions, one plain verdict — whether you need medical coverage for this trip, whether a credit card or employer plan already covers you, and what to check. No sales, no affiliate links.",
+      "Five questions, one plain verdict — whether you need medical coverage for this trip, whether a credit card or employer plan already covers you, and what to check. The verdict is never a sales pitch.",
+  },
+  {
+    href: "/claim-kit",
+    icon: IconBook,
+    title: "The claim kit",
+    blurb:
+      "The checkers say what you're owed; the kit writes the paperwork. Claim letters for flights and baggage with your details filled in, an insurance denial appeal, and the evidence and escalation pack. $15, one-time.",
   },
   {
     href: "/countries",

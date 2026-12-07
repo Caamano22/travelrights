@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/passport", priority: 0.9, changeFrequency: "monthly" },
     { path: "/lost-passport-abroad", priority: 0.9, changeFrequency: "monthly" },
     { path: "/travel-insurance", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/claim-kit", priority: 0.8, changeFrequency: "monthly" },
     { path: "/videos", priority: 0.8, changeFrequency: "weekly" },
     { path: "/countries", priority: 0.8, changeFrequency: "weekly" },
     { path: "/privacy", priority: 0.3, changeFrequency: "monthly" },

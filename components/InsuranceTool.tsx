@@ -73,7 +73,7 @@ export function InsuranceTool() {
       </h1>
       <p className="mt-2 max-w-2xl text-muted">
         Five questions, one plain verdict. This tool doesn&apos;t sell
-        insurance and there are no affiliate links here — just what to
+        insurance, and the verdict is never a pitch — just what to
         buy, what you may already have, and what to check.
       </p>
 

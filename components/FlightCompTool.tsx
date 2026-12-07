@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { VideoPlayer } from "@/components/VideoPlayer";
 import {
   DELAY_BANDS,
   DISTANCE_BANDS,
@@ -101,6 +103,37 @@ export function FlightCompTool() {
         late you arrived. You get the amount, the reason, and the claim
         steps — free, and you keep 100% of what you win.
       </p>
+
+      {/* Watch: the 40-second version */}
+      <section className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+          Watch: Flight delayed in Canada? You could be owed $1,000
+        </h2>
+        <div className="mx-auto mt-5 w-full max-w-[300px]">
+          <VideoPlayer
+            src="/videos/flight-compensation.mp4"
+            poster="/videos/flight-compensation-poster.jpg"
+            label="Video: Flight delayed in Canada? You could be owed $1,000"
+          />
+          <p className="mt-2 text-center text-xs text-muted">
+            AI-generated video
+          </p>
+        </div>
+        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+          Under Canada&apos;s APPR, a large airline owes you $400, $700 or
+          $1,000 for a long delay within its control. Claim firms will file
+          for you and keep a big cut — or check your flight below and claim
+          it yourself, free.
+        </p>
+        <p className="mt-2 text-sm">
+          <Link
+            href="/videos"
+            className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+          >
+            See all videos →
+          </Link>
+        </p>
+      </section>
 
       <div className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
         <span className="mb-2 block text-[13px] font-bold text-muted">

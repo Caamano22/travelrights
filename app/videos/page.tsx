@@ -20,6 +20,17 @@ const VIDEOS = [
     ctaHref: "/lost-passport-abroad",
     ctaLabel: "Open the step-by-step checklist",
   },
+  {
+    slug: "flight-compensation",
+    title: "Flight delayed in Canada? You could be owed $1,000",
+    description:
+      "Under Canada's Air Passenger Protection Regulations, a large airline owes you $400 for a delay of 3 to 6 hours, $700 for 6 to 9 hours, and $1,000 for 9 hours or more — when the delay is within the airline's control. Claim firms will file for you and keep a big cut of that. Check your own flight in a minute and keep all of it.",
+    duration: "0:40",
+    src: "/videos/flight-compensation.mp4",
+    poster: "/videos/flight-compensation-poster.jpg",
+    ctaHref: "/flight-compensation",
+    ctaLabel: "Open the flight compensation checker",
+  },
 ];
 
 export default function VideosPage() {

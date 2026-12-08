@@ -163,6 +163,17 @@ const VIDEOS = [
     ctaHref: "/country/jamaica",
     ctaLabel: "See the full Jamaica country check",
   },
+  {
+    slug: "country-japan",
+    title: "Japan travel check: the traps are paperwork, not safety",
+    description:
+      "Japan carries Canada's lowest advisory, Level 1 of 4 — take normal security precautions. Its traps are administrative, not safety-related: strict medication rules and a hard 90-day limit. Some medicines that are ordinary in Canada, including pseudoephedrine (found in many cold remedies), codeine and Adderall, are banned in Japan, so check your prescriptions against the official guidance before you pack them. No visa is required for tourist stays of up to 90 days, but overstaying is a criminal offence, not a fine. Travel medical insurance is recommended: Japanese care is excellent, but visitors pay the full cost, and language barriers make a policy with a 24/7 assistance line genuinely useful.",
+    duration: "0:40",
+    src: "/videos/country-japan.mp4",
+    poster: "/videos/country-japan-poster.jpg",
+    ctaHref: "/country/japan",
+    ctaLabel: "See the full Japan country check",
+  },
 ];
 
 export default function VideosPage() {

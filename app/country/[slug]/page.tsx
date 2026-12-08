@@ -460,6 +460,51 @@ export default async function CountryPage({
         </section>
       )}
 
+      {slug === "japan" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: Japan travel check — the traps are paperwork,
+              not safety
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-japan.mp4"
+                poster="/videos/country-japan-poster.jpg"
+                label="Video: Japan travel check — the traps are paperwork, not safety"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Japan carries Canada&apos;s lowest advisory, Level 1
+              of 4 — take normal security precautions. Its traps
+              are administrative, not safety-related. No visa is
+              required for tourist stays of up to 90 days and your
+              passport must be valid for the duration of your stay,
+              but do not overstay: exceeding the 90-day limit is a
+              criminal offence in Japan. Immigration officials may
+              ask for a return or onward ticket, confirmed
+              accommodation and proof of sufficient funds. The
+              medication rules are the big one — some medicines
+              that are ordinary in Canada, including
+              pseudoephedrine (found in many cold remedies),
+              codeine and Adderall, are banned in Japan, so check
+              your prescriptions against the official guidance
+              before you pack them. Travel medical insurance is
+              recommended: Japanese care is excellent, but visitors
+              pay the full cost, and language barriers make a
+              policy with a 24/7 assistance line genuinely useful.
+              The full country check is on this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}
         <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">

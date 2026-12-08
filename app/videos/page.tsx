@@ -130,6 +130,17 @@ const VIDEOS = [
     ctaHref: "/country/france",
     ctaLabel: "See the full France country check",
   },
+  {
+    slug: "country-italy",
+    title: "Italy travel check: one budget of days for the whole Europe trip",
+    description:
+      "Canada's official advisory for Italy is Level 2 of 4 — exercise a high degree of caution — mainly for the terrorism threat. Like France and Spain, Italy shares the Schengen 90-day clock: Canadians can spend up to 90 days in any 180-day period across the whole Schengen area, so a long European trip is one budget of days, not one per country. The EU is rolling out new entry and exit registration for non-EU visitors, with a separate ETIAS authorisation planned, so check the official page shortly before you travel. Travel medical insurance is recommended: public hospitals will treat emergencies, but visitors can face bills, and private care and medical repatriation are expensive without a policy.",
+    duration: "0:40",
+    src: "/videos/country-italy.mp4",
+    poster: "/videos/country-italy-poster.jpg",
+    ctaHref: "/country/italy",
+    ctaLabel: "See the full Italy country check",
+  },
 ];
 
 export default function VideosPage() {

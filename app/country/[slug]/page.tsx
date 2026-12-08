@@ -327,6 +327,49 @@ export default async function CountryPage({
         </section>
       )}
 
+      {slug === "italy" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: Italy travel check — one budget of days for
+              the whole Europe trip
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-italy.mp4"
+                poster="/videos/country-italy-poster.jpg"
+                label="Video: Italy travel check — one budget of days for the whole Europe trip"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Canada&apos;s official advice for Italy is Level 2 of
+              4 — exercise a high degree of caution — mainly for the
+              terrorism threat. Like France and Spain, Italy shares
+              the Schengen 90-day clock: Canadians can spend up to 90
+              days in any 180-day period across the whole Schengen
+              area, so a long European trip is one budget of days,
+              not one per country. The EU is rolling out new entry
+              and exit registration for non-EU visitors, and a
+              separate ETIAS travel authorisation is planned — check
+              the official page shortly before you travel, because
+              this is changing. Your passport should be valid for
+              your stay, though airlines may apply stricter rules
+              than the border does. Travel medical insurance is
+              recommended: public hospitals will treat emergencies,
+              but visitors can face bills, and private care and
+              medical repatriation are expensive without a policy.
+              The full country check is on this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}
         <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">

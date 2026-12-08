@@ -239,6 +239,50 @@ export default async function CountryPage({
         </section>
       )}
 
+      {slug === "united-kingdom" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: United Kingdom travel check — the ETA most
+              Canadians now need
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-united-kingdom.mp4"
+                poster="/videos/country-united-kingdom-poster.jpg"
+                label="Video: United Kingdom travel check — the ETA most Canadians now need"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Canada&apos;s official advice for the United Kingdom is
+              Level 2 of 4 — exercise a high degree of caution — mainly
+              for the terrorism threat in large cities; for most
+              Canadian visitors the practical issue is paperwork, not
+              safety. Most Canadians must hold a UK Electronic Travel
+              Authorisation (ETA) before travelling, and it is now
+              strictly enforced — apply on the official UK ETA app or
+              GOV.UK site before you book, and beware overpriced
+              copycat sites. The ETA is valid for 2 years, or until
+              your passport expires if sooner, and you must travel on
+              the same passport you applied with. No visa is needed for
+              visits of up to 6 months, but an ETA does not guarantee
+              entry — the border officer decides. Dual British or Irish
+              citizens are exempt and should travel on their British or
+              Irish passport. Travel medical insurance is recommended:
+              visitors can be charged for hospital treatment, and your
+              provincial plan covers only a small amount. The full
+              country check is on this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}
         <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">

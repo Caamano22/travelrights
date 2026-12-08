@@ -108,6 +108,17 @@ const VIDEOS = [
     ctaHref: "/country/united-states",
     ctaLabel: "See the full United States country check",
   },
+  {
+    slug: "country-united-kingdom",
+    title: "United Kingdom travel check: the ETA most Canadians now need",
+    description:
+      "Canada's official advisory for the United Kingdom is Level 2 of 4 — exercise a high degree of caution — mainly for the terrorism threat in large cities; for most Canadian visitors the practical issue is paperwork, not safety. Most Canadians must hold a UK Electronic Travel Authorisation (ETA) before travelling, and it is now strictly enforced: apply on the official UK ETA app or GOV.UK site before you book, and beware overpriced copycat sites. The ETA is valid for 2 years, or until your passport expires if sooner, and you must travel on the same passport you applied with. No visa is needed for visits of up to 6 months, but an ETA does not guarantee entry.",
+    duration: "0:40",
+    src: "/videos/country-united-kingdom.mp4",
+    poster: "/videos/country-united-kingdom-poster.jpg",
+    ctaHref: "/country/united-kingdom",
+    ctaLabel: "See the full United Kingdom country check",
+  },
 ];
 
 export default function VideosPage() {

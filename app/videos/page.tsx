@@ -152,6 +152,17 @@ const VIDEOS = [
     ctaHref: "/country/spain",
     ctaLabel: "See the full Spain country check",
   },
+  {
+    slug: "country-jamaica",
+    title: "Jamaica travel check: the prep that pays off",
+    description:
+      "Canada's official advisory for Jamaica is Level 2 of 4 — exercise a high degree of caution — due to violent crime, including in some tourist areas, and states of emergency are declared periodically in specific parishes, so check which areas they cover before you go. No visa is required: the length of stay is set by the immigration officer when you arrive, up to 90 days, and you complete Jamaica's online immigration and customs (C5) form before departure or on arrival. Day-biting mosquitoes spread dengue, Zika and chikungunya, and there is no dengue vaccine available in Canada — repellent and covering up are the protection. Travel medical insurance is recommended: serious cases may need evacuation to the US or Canada, which is very expensive uninsured, so confirm your policy includes air evacuation.",
+    duration: "0:40",
+    src: "/videos/country-jamaica.mp4",
+    poster: "/videos/country-jamaica-poster.jpg",
+    ctaHref: "/country/jamaica",
+    ctaLabel: "See the full Jamaica country check",
+  },
 ];
 
 export default function VideosPage() {

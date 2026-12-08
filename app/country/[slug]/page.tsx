@@ -414,6 +414,52 @@ export default async function CountryPage({
         </section>
       )}
 
+      {slug === "jamaica" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: Jamaica travel check — the prep that pays off
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-jamaica.mp4"
+                poster="/videos/country-jamaica-poster.jpg"
+                label="Video: Jamaica travel check — the prep that pays off"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Canada&apos;s official advice for Jamaica is Level 2
+              of 4 — exercise a high degree of caution — due to
+              violent crime, including in some tourist areas.
+              States of emergency are declared periodically in
+              specific parishes, so check which areas they cover
+              before you go. No visa is required: the length of
+              stay is set by the immigration officer when you
+              arrive, up to 90 days, and you complete Jamaica&apos;s
+              online immigration and customs (C5) form before
+              departure or on arrival, as directed by your airline.
+              You may be asked for a return or onward ticket and
+              the address where you are staying. Day-biting
+              mosquitoes spread dengue, Zika and chikungunya, and
+              there is no dengue vaccine available in Canada —
+              repellent and covering up are the protection.
+              Hepatitis A vaccination is recommended for most
+              travellers. Travel medical insurance is recommended:
+              serious cases may need evacuation to the US or
+              Canada, which is very expensive uninsured, so confirm
+              your policy includes air evacuation. The full country
+              check is on this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}
         <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">

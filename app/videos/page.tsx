@@ -97,6 +97,17 @@ const VIDEOS = [
     ctaHref: "/country/dominican-republic",
     ctaLabel: "See the full Dominican Republic country check",
   },
+  {
+    slug: "country-united-states",
+    title: "United States travel check: the border, the 30-day rule, and the insurance gap",
+    description:
+      "Canada's official advisory for the United States is Level 1 of 4 — take normal security precautions — the lowest level there is; the border itself is the main friction point, where officers decide admission and length of stay case by case. By air, present a passport valid for the duration of your stay, or a NEXUS card at designated airports; by land, children 15 and under can use a birth certificate instead. Canadians can usually stay up to six months without a visa, but stays over 30 days carry a US registration requirement — check your I-94 record. US hospital care is among the most expensive in the world and your provincial plan covers only a small fraction, so even a short cross-border trip is worth covering.",
+    duration: "0:40",
+    src: "/videos/country-united-states.mp4",
+    poster: "/videos/country-united-states-poster.jpg",
+    ctaHref: "/country/united-states",
+    ctaLabel: "See the full United States country check",
+  },
 ];
 
 export default function VideosPage() {

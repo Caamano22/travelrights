@@ -195,6 +195,50 @@ export default async function CountryPage({
         </section>
       )}
 
+      {slug === "united-states" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: United States travel check — the border, the
+              30-day rule, and the insurance gap
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-united-states.mp4"
+                poster="/videos/country-united-states-poster.jpg"
+                label="Video: United States travel check — the border, the 30-day rule, and the insurance gap"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Canada&apos;s official advice for the United States is
+              Level 1 of 4 — take normal security precautions — the
+              lowest level there is; the real friction is the border
+              itself, where officers decide admission and length of
+              stay case by case. By air, present a passport valid for
+              the duration of your stay, or a valid NEXUS card at
+              designated airports. By land or water, travellers 16 and
+              over need a passport or a Trusted Traveller Program card
+              such as NEXUS; children 15 and under can present a birth
+              certificate or citizenship certificate instead. Canadians
+              can usually stay up to six months without a visa, but
+              stays over 30 days carry a US registration requirement —
+              check your I-94 record to confirm how you were admitted.
+              And this is the destination where travel medical
+              insurance matters most: US hospital care is among the
+              most expensive in the world, and your provincial health
+              plan covers only a small fraction of it. The full country
+              check is on this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}
         <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">

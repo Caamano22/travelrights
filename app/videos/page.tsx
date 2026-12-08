@@ -119,6 +119,17 @@ const VIDEOS = [
     ctaHref: "/country/united-kingdom",
     ctaLabel: "See the full United Kingdom country check",
   },
+  {
+    slug: "country-france",
+    title: "France travel check: the 90-day clock that covers 29 countries",
+    description:
+      "Canada's official advisory for France is Level 2 of 4 — exercise a high degree of caution — mainly for the terrorism threat. France is in the Schengen area, so the rule that matters for longer trips is the shared 90-day clock, not France alone: Canadians can spend up to 90 days in any 180-day period across all 29 Schengen countries, and days in Spain or Italy count on the same clock. The EU is rolling out new entry and exit registration for non-EU visitors, with a separate ETIAS authorisation planned, so check the official page shortly before you travel. Travel medical insurance is recommended: France has excellent hospitals, but visitors can be billed and your provincial plan reimburses only a small amount.",
+    duration: "0:40",
+    src: "/videos/country-france.mp4",
+    poster: "/videos/country-france-poster.jpg",
+    ctaHref: "/country/france",
+    ctaLabel: "See the full France country check",
+  },
 ];
 
 export default function VideosPage() {

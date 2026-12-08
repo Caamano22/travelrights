@@ -283,6 +283,50 @@ export default async function CountryPage({
         </section>
       )}
 
+      {slug === "france" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: France travel check — the 90-day clock that
+              covers 29 countries
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-france.mp4"
+                poster="/videos/country-france-poster.jpg"
+                label="Video: France travel check — the 90-day clock that covers 29 countries"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Canada&apos;s official advice for France is Level 2 of
+              4 — exercise a high degree of caution — mainly for the
+              terrorism threat. France is in the Schengen area, so the
+              rule that matters for longer trips is the shared 90-day
+              clock, not France alone: Canadians can spend up to 90
+              days in any 180-day period across the whole Schengen
+              area of 29 countries, and days in Spain, Italy and other
+              Schengen countries all count on the same clock. The EU
+              is rolling out new entry and exit registration for
+              non-EU visitors, and a separate ETIAS travel
+              authorisation is planned — check the official page
+              shortly before you travel, because this is changing.
+              Your passport should be valid for your stay, though
+              airlines may apply stricter rules than the border does.
+              Travel medical insurance is recommended: France has
+              excellent hospitals, but visitors can be billed, and
+              your provincial plan reimburses only a small amount. The
+              full country check is on this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}
         <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">

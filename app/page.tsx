@@ -5,6 +5,7 @@ import {
   IconArrowRight,
   IconBook,
   IconCheck,
+  IconClock,
   IconGlobe,
   IconPassport,
   IconPlane,
@@ -162,6 +163,55 @@ export default function HomePage() {
               </span>
             </Link>
           ))}
+        </div>
+      </section>
+
+      {/* Problem guides: cruises and trains */}
+      <section className="mx-auto max-w-5xl px-4 pb-14 sm:px-6">
+        <h2 className="font-display text-3xl font-bold tracking-tight text-deep">
+          When it isn&apos;t a flight
+        </h2>
+        <p className="mt-2 max-w-2xl text-muted">
+          Cruises and trains have no compensation law behind them — but
+          both have rules worth knowing before you need them.
+        </p>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+          <Link
+            href="/cruise-problems"
+            className="group rounded-2xl border border-line bg-white p-6 transition-colors hover:border-deep"
+          >
+            <IconGlobe className="h-8 w-8 text-deep" />
+            <h3 className="mt-3 text-lg font-bold text-deep group-hover:underline">
+              Cruise problem guide
+            </h3>
+            <p className="mt-1.5 text-[15px] leading-relaxed text-muted">
+              No compensation law covers a cruise — your rights sit in the
+              ticket contract. But a cancelled sailing, a stalled refund, an
+              agency collapse and a missed flight home each have a real
+              lever: chargebacks, the US FMC, and three provincial funds.
+            </p>
+            <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-bold text-accent-dark">
+              Read the guide <IconArrowRight className="h-4 w-4" />
+            </span>
+          </Link>
+          <Link
+            href="/via-rail-delays"
+            className="group rounded-2xl border border-line bg-white p-6 transition-colors hover:border-deep"
+          >
+            <IconClock className="h-8 w-8 text-deep" />
+            <h3 className="mt-3 text-lg font-bold text-deep group-hover:underline">
+              VIA Rail delay guide
+            </h3>
+            <p className="mt-1.5 text-[15px] leading-relaxed text-muted">
+              Canada has no rail rights law, so a late train gets you
+              whatever VIA&apos;s own policy offers: 25%, 50% or 100% of
+              the fare as credit in the Québec City–Windsor Corridor — and
+              nothing at all on long-distance routes.
+            </p>
+            <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-bold text-accent-dark">
+              Read the guide <IconArrowRight className="h-4 w-4" />
+            </span>
+          </Link>
         </div>
       </section>
 

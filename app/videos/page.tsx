@@ -86,6 +86,17 @@ const VIDEOS = [
     ctaHref: "/country/mexico",
     ctaLabel: "See the full Mexico country check",
   },
+  {
+    slug: "country-dominican-republic",
+    title: "Dominican Republic travel check: the free form copycat sites charge for",
+    description:
+      "Canada's official advisory for the Dominican Republic is Level 2 of 4 — exercise a high degree of caution — because of crime; most Canadian visits are resort stays in Punta Cana and Puerto Plata. Before you fly, complete the free electronic E-ticket: you need it to enter and to exit, and copycat sites charge for a form that costs nothing on the official portal. Until December 31, 2026, Canadian tourists can enter with a passport valid for the length of the stay — the standard six-month rule applies otherwise. Dengue is widespread and there is no dengue vaccine available in Canada, so bite prevention matters, day and night.",
+    duration: "0:40",
+    src: "/videos/country-dominican-republic.mp4",
+    poster: "/videos/country-dominican-republic-poster.jpg",
+    ctaHref: "/country/dominican-republic",
+    ctaLabel: "See the full Dominican Republic country check",
+  },
 ];
 
 export default function VideosPage() {

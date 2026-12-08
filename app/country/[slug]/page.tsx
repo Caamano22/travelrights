@@ -153,6 +153,48 @@ export default async function CountryPage({
         </section>
       )}
 
+      {slug === "dominican-republic" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: Dominican Republic travel check — the free form
+              copycat sites charge for
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-dominican-republic.mp4"
+                poster="/videos/country-dominican-republic-poster.jpg"
+                label="Video: Dominican Republic travel check — the free form copycat sites charge for"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Canada&apos;s official advice for the Dominican Republic
+              is Level 2 of 4 — exercise a high degree of caution —
+              because of crime; most Canadian visits are resort stays in
+              Punta Cana and Puerto Plata, and the advisory is aimed at
+              travel beyond the resort gate as much as inside it. Before
+              you fly, complete the free electronic E-ticket — you need
+              it to enter and to exit, and copycat sites charge for a
+              form that costs nothing on the official portal. Flying in,
+              the tourist card is included in your airline ticket.
+              Passport timing: until December 31, 2026, Canadian
+              tourists can enter with a passport valid for the length of
+              the stay; the standard six-month rule applies otherwise,
+              so check before a 2027 trip. Dengue is widespread and
+              there is no dengue vaccine available in Canada — bite
+              prevention matters, day and night. The full country check
+              is on this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}
         <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">

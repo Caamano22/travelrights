@@ -141,6 +141,17 @@ const VIDEOS = [
     ctaHref: "/country/italy",
     ctaLabel: "See the full Italy country check",
   },
+  {
+    slug: "country-spain",
+    title: "Spain travel check: the real risk is pickpockets, not the headline",
+    description:
+      "Canada's official advisory for Spain is Level 2 of 4 — exercise a high degree of caution — mainly for the terrorism threat, with petty crime a persistent issue in tourist areas. Spain shares the Schengen 90-day clock with France, Italy and 26 other countries: Canadians can spend up to 90 days in any 180-day period across the whole Schengen area. The EU is rolling out new entry and exit registration for non-EU visitors, with a separate ETIAS authorisation planned, so check the official page shortly before you travel. Travel medical insurance is recommended: emergency care is strong, but visitors can be billed, and medical repatriation to Canada is the expensive scenario — a policy that includes evacuation is the point of buying one here.",
+    duration: "0:40",
+    src: "/videos/country-spain.mp4",
+    poster: "/videos/country-spain-poster.jpg",
+    ctaHref: "/country/spain",
+    ctaLabel: "See the full Spain country check",
+  },
 ];
 
 export default function VideosPage() {

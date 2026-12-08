@@ -370,6 +370,50 @@ export default async function CountryPage({
         </section>
       )}
 
+      {slug === "spain" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              Watch: Spain travel check — the real risk is
+              pickpockets, not the headline
+            </h2>
+            <div className="mx-auto mt-5 w-full max-w-[300px]">
+              <VideoPlayer
+                src="/videos/country-spain.mp4"
+                poster="/videos/country-spain-poster.jpg"
+                label="Video: Spain travel check — the real risk is pickpockets, not the headline"
+              />
+            </div>
+            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+              Canada&apos;s official advice for Spain is Level 2 of
+              4 — exercise a high degree of caution — mainly for the
+              terrorism threat, with petty crime a persistent issue
+              in tourist areas. Spain shares the Schengen 90-day
+              clock with France, Italy and 26 other countries:
+              Canadians can spend up to 90 days in any 180-day
+              period across the whole Schengen area. The EU is
+              rolling out new entry and exit registration for non-EU
+              visitors, and a separate ETIAS travel authorisation
+              is planned — check the official page shortly before
+              you travel. Your passport should be valid for your
+              stay, though airlines may apply stricter rules than
+              the border does. Travel medical insurance is
+              recommended: emergency care is strong, but visitors
+              can be billed, and medical repatriation to Canada is
+              the expensive scenario — a policy that includes
+              evacuation is the point of buying one here. The full
+              country check is on this page.
+            </p>
+            <p className="mt-2 text-sm">
+              <Link
+                href="/videos"
+                className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+              >
+                See all videos →
+              </Link>
+            </p>
+        </section>
+      )}
+
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {/* Entry */}
         <section className="rounded-2xl border border-line bg-white p-6 sm:p-7">

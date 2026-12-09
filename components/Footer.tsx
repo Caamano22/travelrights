@@ -38,6 +38,37 @@ export function Footer() {
           for passports. Figures shown are the published amounts, checked{" "}
           {CHECKED}.
         </p>
+        <div className="mt-8 border-t border-line pt-6">
+          <p className="text-xs font-semibold uppercase tracking-wider text-muted">
+            More from Caamo Labs
+          </p>
+          <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+            <li>
+              <a className="font-semibold text-deep underline underline-offset-2" href="https://geddit.ca" target="_blank" rel="noreferrer">
+                Geddit
+              </a>
+              <span className="block text-sm text-muted">Got a problem? Get a plan — everyday problems in BC, sorted step by step.</span>
+            </li>
+            <li>
+              <a className="font-semibold text-deep underline underline-offset-2" href="https://askemall.com" target="_blank" rel="noreferrer">
+                AskEmAll
+              </a>
+              <span className="block text-sm text-muted">One question, several AI answers side by side.</span>
+            </li>
+            <li>
+              <a className="font-semibold text-deep underline underline-offset-2" href="https://rentalrights.ca" target="_blank" rel="noreferrer">
+                RentalRights
+              </a>
+              <span className="block text-sm text-muted">Tenancy rights and tools for BC and Ontario renters and landlords.</span>
+            </li>
+            <li>
+              <a className="font-semibold text-deep underline underline-offset-2" href="https://stratarights.ca" target="_blank" rel="noreferrer">
+                StrataRights
+              </a>
+              <span className="block text-sm text-muted">Strata and condo tools for BC and Ontario owners and councils.</span>
+            </li>
+          </ul>
+        </div>
         <p className="mt-6 text-xs text-muted">
           TravelRights is a Caamo Labs project.
         </p>

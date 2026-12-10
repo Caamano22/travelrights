@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Inter, Source_Serif_4 } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { Header } from "@/components/Header";
@@ -44,6 +45,15 @@ export default function RootLayout({
         <main>{children}</main>
         <Footer />
         <Analytics />
+        <Script id="travelpayouts-drive" strategy="beforeInteractive">
+          {`(function () {
+  var script = document.createElement("script");
+  script.async = 1;
+  script.setAttribute("data-cmp-ab", "2");
+  script.src = "https://emrld.ltd/NjEzNjI2.js?t=613626";
+  document.head.appendChild(script);
+})();`}
+        </Script>
       </body>
     </html>
   );

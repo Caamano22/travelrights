@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/videos", priority: 0.8, changeFrequency: "weekly" },
     { path: "/countries", priority: 0.8, changeFrequency: "weekly" },
     { path: "/privacy", priority: 0.3, changeFrequency: "monthly" },
+    { path: "/how-we-make-money", priority: 0.3, changeFrequency: "monthly" },
     ...COUNTRIES.map((c) => ({
       path: `/country/${c.slug}`,
       priority: 0.7,

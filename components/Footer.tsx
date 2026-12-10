@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CHECKED, SOURCES } from "@/lib/travel";
 
 export function Footer() {
@@ -69,6 +70,17 @@ export function Footer() {
             </li>
           </ul>
         </div>
+        <p className="mt-6 text-xs text-muted">
+          Some links on this site are affiliate links. If you buy through
+          them, TravelRights may earn a commission — it never costs you
+          extra, and it never changes what our tools tell you.{" "}
+          <Link
+            className="font-semibold text-deep underline underline-offset-2"
+            href="/how-we-make-money"
+          >
+            How TravelRights makes money
+          </Link>
+        </p>
         <p className="mt-6 text-xs text-muted">
           TravelRights is a Caamo Labs project.
         </p>

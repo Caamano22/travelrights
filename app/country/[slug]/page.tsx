@@ -8,6 +8,7 @@ import {
   getCountry,
 } from "@/lib/travel";
 import { VideoPlayer } from "@/components/VideoPlayer";
+import { AIRALO_LINK, YESIM_LINK } from "@/lib/affiliates";
 
 export function generateStaticParams() {
   return COUNTRIES.map((c) => ({ slug: c.slug }));
@@ -551,6 +552,37 @@ export default async function CountryPage({
           >
             Run the insurance check for your trip →
           </Link>
+        </p>
+      </section>
+
+      {/* Staying connected */}
+      <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+        <h2 className="font-display text-xl font-bold tracking-tight text-deep">
+          Staying connected in {country.name}
+        </h2>
+        <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-ink/90">
+          An eSIM gets you mobile data on arrival — no local SIM hunt,
+          and no surprise roaming bill from your Canadian carrier.{" "}
+          <a
+            className="font-semibold text-deep underline underline-offset-2"
+            href={AIRALO_LINK}
+            target="_blank"
+            rel="sponsored noreferrer"
+          >
+            Airalo
+          </a>{" "}
+          sells eSIMs for {country.name}, and{" "}
+          <a
+            className="font-semibold text-deep underline underline-offset-2"
+            href={YESIM_LINK}
+            target="_blank"
+            rel="sponsored noreferrer"
+          >
+            Yesim
+          </a>{" "}
+          is another option worth comparing before you buy. Both are
+          affiliate links: if you buy through one, TravelRights may earn
+          a commission — it never costs you extra.
         </p>
       </section>
 

@@ -43,9 +43,9 @@ export default function PrivacyPage() {
         <p>
           Our pages link to official sources (Government of Canada,
           regulators and similar bodies). Those sites have their own
-          privacy practices. If affiliate links are ever added to this
-          site, they will be labelled as affiliate links on the page where
-          they appear.
+          privacy practices. Some pages also carry affiliate links;
+          they are labelled as affiliate links on the page where they
+          appear.
         </p>
         <h2 className="font-display text-xl font-bold text-deep">
           Questions

@@ -3,7 +3,8 @@ import Link from "next/link";
 import { CHECKED } from "@/lib/travel";
 
 export const metadata: Metadata = {
-  title: "VIA Rail delay? What VIA's policy actually pays — travelrights.ca",
+  title: "VIA Rail delay compensation: what VIA's policy actually pays — travelrights.ca",
+  alternates: { canonical: "/via-rail-delays" },
   description:
     "Canada has no passenger-rights law for trains. What you get for a late VIA Rail train is VIA's own policy: 25%, 50% or 100% of the fare as credit — but only in the Québec City–Windsor Corridor, and nothing at all on long-distance routes. Checked December 2026. General information, not legal advice.",
 };

@@ -12,7 +12,8 @@ import {
 } from "@/lib/travel";
 
 export const metadata: Metadata = {
-  title: "Lost your passport abroad? Do this, in order — travelrights.ca",
+  title: "Lost Canadian passport abroad? Do this, in order — travelrights.ca",
+  alternates: { canonical: "/lost-passport-abroad" },
   description:
     "The calm, ordered checklist for Canadians who lose a passport abroad: report it, reach the nearest Government of Canada office or the 24/7 Emergency Watch and Response Centre (+1 613 996 8885), and get a temporary passport or emergency travel document. Fees and phone numbers, checked December 2026.",
 };

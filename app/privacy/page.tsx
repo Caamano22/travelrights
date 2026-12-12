@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy — travelrights.ca",
+  alternates: { canonical: "/privacy" },
   description:
     "How travelrights.ca handles your information: no accounts, no sign-ups, tools that run in your browser, and basic anonymous analytics.",
 };

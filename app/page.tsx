@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
 import {
@@ -13,6 +14,10 @@ import {
   IconSuitcase,
 } from "@/components/icons";
 import { ADVISORY_LABELS, CHECKED, COUNTRIES } from "@/lib/travel";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const TOOLS = [
   {

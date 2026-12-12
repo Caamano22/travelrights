@@ -17,12 +17,11 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "travelrights.ca — Before you go, and when it goes wrong.",
+  title: "TravelRights Canada: flight compensation, passports, advisories",
   description:
     "Plain-language travel tools for Canadians: check flight-delay compensation, baggage deadlines, passport routes and country advisories — before you go, and when it goes wrong. General information, not legal advice. Free to use.",
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://travelrights.ca",
-  ),
+  // www is the canonical host (the apex 308-redirects to it).
+  metadataBase: new URL("https://www.travelrights.ca"),
   openGraph: {
     title: "travelrights.ca — Before you go, and when it goes wrong.",
     description:

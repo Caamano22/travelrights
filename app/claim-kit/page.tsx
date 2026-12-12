@@ -7,7 +7,8 @@ import { getEntitlements } from "@/lib/entitlements";
 import { KIT_PARTS } from "@/lib/kit";
 
 export const metadata: Metadata = {
-  title: "Claim kit — travelrights.ca",
+  title: "Flight & baggage claim letters for Canadians ($15) — travelrights.ca",
+  alternates: { canonical: "/claim-kit" },
   description:
     "The paperwork, filled in: a flight claim letter for the APPR, EU261, UK261 or US DOT rules, a Montreal Convention baggage claim letter with your deadline computed, an insurance denial appeal, and the evidence and escalation pack. $15 one-time. The checkers stay free. General information, not legal advice.",
 };

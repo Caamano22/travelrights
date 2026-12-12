@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "How TravelRights makes money — travelrights.ca",
+  alternates: { canonical: "/how-we-make-money" },
   description:
     "TravelRights is free to use. Some pages carry labelled affiliate links; here is how that money works and the three promises we make about it.",
 };

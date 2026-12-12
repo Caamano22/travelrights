@@ -5,7 +5,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: "/api/",
     },
-    sitemap: "https://travelrights.ca/sitemap.xml",
+    sitemap: "https://www.travelrights.ca/sitemap.xml",
   };
 }

@@ -4,6 +4,7 @@ import { VideoPlayer } from "@/components/VideoPlayer";
 
 export const metadata: Metadata = {
   title: "Videos — travelrights.ca",
+  alternates: { canonical: "/videos" },
   description:
     "Short videos that explain your travel rights in plain language. Watch what to do in under a minute, then use the tool it points to. General information, not legal advice.",
 };

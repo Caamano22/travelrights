@@ -3,7 +3,8 @@ import Link from "next/link";
 import { CHECKED } from "@/lib/travel";
 
 export const metadata: Metadata = {
-  title: "Cruise problems: what you're actually owed — travelrights.ca",
+  title: "Cruise cancelled or refund stalled? What Canadians are owed — travelrights.ca",
+  alternates: { canonical: "/cruise-problems" },
   description:
     "There is no flight-style compensation law for cruises. Your rights sit in the ticket contract — but a cancelled sailing, a stalled refund, an agency collapse and a missed flight home each have a real lever. The honest map, checked December 2026. General information, not legal advice.",
 };

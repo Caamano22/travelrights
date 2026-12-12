@@ -4,7 +4,8 @@ import { ADVISORY_LABELS, CHECKED, COUNTRIES } from "@/lib/travel";
 import { AdvisoryChecker } from "@/components/AdvisoryChecker";
 
 export const metadata: Metadata = {
-  title: "Country guides for Canadians — travelrights.ca",
+  title: "Travel advisories for Canadians: 31 country guides — travelrights.ca",
+  alternates: { canonical: "/countries" },
   description:
     "One-page snapshots of the destinations Canadians visit most: the official Government of Canada advisory level, entry rules, vaccination notes and the insurance angle. Checked December 2026 against travel.gc.ca.",
 };

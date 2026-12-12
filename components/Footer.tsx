@@ -80,6 +80,13 @@ export function Footer() {
           >
             How TravelRights makes money
           </Link>
+          {" · "}
+          <Link
+            className="font-semibold text-deep underline underline-offset-2"
+            href="/privacy"
+          >
+            Privacy
+          </Link>
         </p>
         <p className="mt-6 text-xs text-muted">
           TravelRights is a Caamo Labs project.

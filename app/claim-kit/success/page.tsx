@@ -7,6 +7,7 @@ import { getStripe, verifyKitCheckoutSession } from "@/lib/stripe";
 export const metadata: Metadata = {
   title: "Thanks for your purchase — travelrights.ca",
   description: "Your Claim Kit purchase confirmation.",
+  robots: { index: false, follow: false },
 };
 
 /**

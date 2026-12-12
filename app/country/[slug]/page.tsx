@@ -22,9 +22,13 @@ export async function generateMetadata({
   const { slug } = await params;
   const country = getCountry(slug);
   if (!country) return {};
+  const uk = slug === "united-kingdom";
   return {
-    title: `${country.name} for Canadians: advisory, entry rules, vaccines, insurance — travelrights.ca`,
-    description: `Canada's official advisory for ${country.name}: Level ${country.advisoryLevel} of 4 — ${ADVISORY_LABELS[country.advisoryLevel]}. Entry requirements for Canadian passport holders, vaccination notes and the insurance angle. Checked ${CHECKED} against travel.gc.ca.`,
+    title: uk
+      ? `UK travel advisory for Canadians: travelling from Canada to the UK — travelrights.ca`
+      : `${country.name} travel advisory for Canadians: Level ${country.advisoryLevel} of 4 — travelrights.ca`,
+    description: `Canada's official ${country.name} travel advisory: Level ${country.advisoryLevel} of 4 — ${ADVISORY_LABELS[country.advisoryLevel]}.${uk ? " Travelling from Canada to the UK: the ETA most Canadians now need." : ""} Entry requirements for Canadian passport holders, vaccination notes and the insurance angle. Checked ${CHECKED} against travel.gc.ca.`,
+    alternates: { canonical: `/country/${country.slug}` },
   };
 }
 
@@ -52,9 +56,15 @@ export default async function CountryPage({
         </Link>
       </p>
       <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-deep">
-        {country.name} for Canadians
+        {country.name} travel advisory for Canadians
       </h1>
       <p className="mt-2 max-w-2xl text-muted">
+        Canada&apos;s official advisory for {country.name} is Level{" "}
+        {country.advisoryLevel} of 4 — {ADVISORY_LABELS[country.advisoryLevel]}
+        {country.regionalAdvisories ? ", with regional advisories" : ""}.
+        {slug === "united-kingdom"
+          ? " Travelling from Canada to the UK, the practical hurdle for most Canadians is the ETA, covered below."
+          : ""}{" "}
         {country.region} · Advisory checked {CHECKED} against the
         Government of Canada&apos;s official travel advice.
       </p>
@@ -614,6 +624,20 @@ export default async function CountryPage({
               Save the lost-passport emergency guide
             </Link>{" "}
             — the page you hope you never open, on the phone you&apos;ll have with you.
+          </li>
+          <li>
+            <Link className="font-semibold text-deep underline underline-offset-2" href="/flight-compensation">
+              Flight delay compensation checker
+            </Link>{" "}
+            — what a delayed or cancelled flight to or from {country.name}{" "}
+            may owe you under Canada&apos;s APPR or the rules at the other end.
+          </li>
+          <li>
+            <Link className="font-semibold text-deep underline underline-offset-2" href="/baggage">
+              Baggage claim deadlines
+            </Link>{" "}
+            — the 7-day and 21-day written-notice rules if a bag arrives
+            damaged, late, or not at all.
           </li>
         </ul>
         <p className="mt-4 text-sm text-muted">

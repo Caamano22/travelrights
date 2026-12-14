@@ -13,7 +13,7 @@
 
 export const CHECKED = "December 2026";
 
-export const SITE_URL = "https://travelrights.ca";
+export const SITE_URL = "https://www.travelrights.ca";
 
 /* ------------------------------------------------------------------ */
 /* Official sources                                                    */

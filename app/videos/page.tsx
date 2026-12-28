@@ -66,6 +66,17 @@ const VIDEOS = [
     ctaLabel: "Open the travel insurance verdict tool",
   },
   {
+    slug: "country-cuba-strike-update",
+    title: "Cuba travel check: US strike in Havana — what Canadians need to know",
+    description:
+      "On December 28, 2026, a US military strike took place in the Port of Havana. Canada's advice for Cuba remains Level 3 of 4 — avoid non-essential travel — and Canadians in Cuba are told to shelter in place and stay where they are: the situation is tense and could escalate quickly. All Canadian airlines have suspended service to Cuba until further notice; international airlines still operate but may be limited on short notice, and the Embassy of Canada's ability to provide consular services may become limited. Register with Registration of Canadians Abroad, and keep two numbers handy: the Embassy of Canada in Havana, +53 7 204-2516, and Ottawa's Emergency Watch Centre, +1 613-996-8885 (collect).",
+    duration: "0:46",
+    src: "/videos/country-cuba-strike-update.mp4",
+    poster: "/videos/country-cuba-strike-update-poster.jpg",
+    ctaHref: "/country/cuba",
+    ctaLabel: "See the Cuba update and full country check",
+  },
+  {
     slug: "country-cuba",
     title: "Cuba travel warning: Canada's Level 3 advisory, explained",
     description:

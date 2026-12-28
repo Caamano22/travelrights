@@ -93,6 +93,75 @@ export default async function CountryPage({
       </section>
 
       {slug === "cuba" && (
+        <section className="mt-6 rounded-2xl border-2 border-red-300 bg-white p-6 sm:p-7">
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="rounded-full bg-red-200 px-3 py-1.5 text-sm font-bold text-red-950">
+              Update — December 28, 2026
+            </span>
+            <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+              US strike in Havana: what Canadians in Cuba should do now
+            </h2>
+          </div>
+          <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink/90">
+            On December 28, 2026, a US military strike took place in the
+            Port of Havana. Canada&apos;s advice for Cuba remains Level 3
+            of 4 — avoid non-essential travel — and Ottawa describes the
+            current situation as tense, warning that it could escalate
+            quickly.
+          </p>
+          <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink/90">
+            If you are in Cuba now: shelter in place and stay where you
+            are until the situation clears. All Canadian airlines have
+            suspended service to Cuba until further notice; international
+            airlines are still operating, but their flights may become
+            limited on short notice. The Embassy of Canada&apos;s ability
+            to provide consular services may also become limited,
+            particularly if the situation deteriorates further.
+          </p>
+          <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink/90">
+            Register with the Registration of Canadians Abroad service so
+            the Government of Canada can reach you with updates, and keep
+            these numbers handy:
+          </p>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-ink/90">
+            <li>
+              Embassy of Canada in Havana:{" "}
+              <strong>+53 7 204-2516</strong>
+            </li>
+            <li>
+              Emergency Watch Centre, Ottawa (24/7, collect calls
+              accepted): <strong>+1 613-996-8885</strong>
+            </li>
+          </ul>
+          <h3 className="mt-6 font-display text-xl font-bold tracking-tight text-deep">
+            Watch: Cuba travel check — US strike in Havana, what
+            Canadians need to know
+          </h3>
+          <div className="mx-auto mt-5 w-full max-w-[300px]">
+            <VideoPlayer
+              src="/videos/country-cuba-strike-update.mp4"
+              poster="/videos/country-cuba-strike-update-poster.jpg"
+              label="Video: Cuba travel check — US strike in Havana, what Canadians need to know"
+            />
+          </div>
+          <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
+            The short version of this update: the strike, the
+            shelter-in-place advice, the suspended Canadian flights, and
+            the two numbers above. The full country check, including the
+            shortages background below, is on this page.
+          </p>
+          <p className="mt-2 text-sm">
+            <Link
+              href="/videos"
+              className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+            >
+              See all videos →
+            </Link>
+          </p>
+        </section>
+      )}
+
+      {slug === "cuba" && (
         <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
             <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
               Watch: Cuba travel warning — Canada&apos;s Level 3 advisory,

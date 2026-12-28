@@ -10,6 +10,13 @@ const nextConfig: NextConfig = {
         destination: "/travel-insurance",
         permanent: true,
       },
+      {
+        // Search results point at /destinations/cuba, but the Cuba
+        // guide lives under /country — send visitors to the real page.
+        source: "/destinations/cuba",
+        destination: "/country/cuba",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,

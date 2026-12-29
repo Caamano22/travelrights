@@ -469,9 +469,9 @@ export const COUNTRIES: Country[] = [
     slug: "cuba",
     name: "Cuba",
     region: "Caribbean",
-    advisoryLevel: 3,
+    advisoryLevel: 4,
     advisoryNote:
-      "Canada advises avoiding non-essential travel to Cuba because of the ongoing energy and supply crisis. Canadian airlines suspended their Cuba services in 2026 — most Canadians now reach Cuba through a third country, which changes the paperwork.",
+      "Canada advises avoiding all travel to Cuba due to recent military strikes in Cuba and the possibility of further strikes. If you are in Cuba, continue to shelter in place.",
     entry: [
       "Cuba replaced the old tourist card with an electronic visa (eVisa). On direct flights from Canada it was typically bundled with the ticket; travelling via a third country, you must apply for the eVisa yourself before departure.",
       "Every traveller must complete the D'Viajeros digital entry form within 7 days before arrival and present the QR code on entry.",
@@ -483,7 +483,7 @@ export const COUNTRIES: Country[] = [
       "The mandatory item for Cuba is not a vaccine — it's the insurance proof listed above.",
     ],
     insurance:
-      "Not optional: proof of medical coverage valid in Cuba is an entry requirement. Confirm your policy actually covers Cuba (policies issued by US companies may not be accepted) and carry printed proof. At a Level 3 advisory, also check whether your policy excludes travel against government advice.",
+      "Not optional: proof of medical coverage valid in Cuba is an entry requirement. Confirm your policy actually covers Cuba (policies issued by US companies may not be accepted) and carry printed proof. At a Level 4 advisory, check whether your policy excludes travel against government advice, and do not assume a new trip to Cuba will be covered.",
     officialUrl: "https://travel.gc.ca/destinations/cuba",
   },
   {

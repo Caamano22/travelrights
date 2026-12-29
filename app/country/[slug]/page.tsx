@@ -59,14 +59,25 @@ export default async function CountryPage({
         {country.name} travel advisory for Canadians
       </h1>
       <p className="mt-2 max-w-2xl text-muted">
-        Canada&apos;s official advisory for {country.name} is Level{" "}
-        {country.advisoryLevel} of 4 — {ADVISORY_LABELS[country.advisoryLevel]}
-        {country.regionalAdvisories ? ", with regional advisories" : ""}.
-        {slug === "united-kingdom"
-          ? " Travelling from Canada to the UK, the practical hurdle for most Canadians is the ETA, covered below."
-          : ""}{" "}
-        {country.region} · Advisory checked {CHECKED} against the
-        Government of Canada&apos;s official travel advice.
+        {slug === "cuba" ? (
+          <>
+            Canada&apos;s official advisory for Cuba is Level 4 of 4 —
+            Avoid all travel. Caribbean · Advisory updated December 28,
+            2026 at 15:07 ET against the Government of Canada&apos;s
+            official travel advice.
+          </>
+        ) : (
+          <>
+            Canada&apos;s official advisory for {country.name} is Level{" "}
+            {country.advisoryLevel} of 4 — {ADVISORY_LABELS[country.advisoryLevel]}
+            {country.regionalAdvisories ? ", with regional advisories" : ""}.
+            {slug === "united-kingdom"
+              ? " Travelling from Canada to the UK, the practical hurdle for most Canadians is the ETA, covered below."
+              : ""}{" "}
+            {country.region} · Advisory checked {CHECKED} against the
+            Government of Canada&apos;s official travel advice.
+          </>
+        )}
       </p>
 
       {/* Advisory */}
@@ -96,32 +107,32 @@ export default async function CountryPage({
         <section className="mt-6 rounded-2xl border-2 border-red-300 bg-white p-6 sm:p-7">
           <div className="flex flex-wrap items-center gap-3">
             <span className="rounded-full bg-red-200 px-3 py-1.5 text-sm font-bold text-red-950">
-              Update — December 28, 2026
+              Update — December 28, 2026, 15:07 ET
             </span>
             <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
-              US strike in Havana: what Canadians in Cuba should do now
+              US strike in Havana: Canada now says avoid all travel to Cuba
             </h2>
           </div>
           <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink/90">
-            On December 28, 2026, a US military strike took place in the
-            Port of Havana. Canada&apos;s advice for Cuba remains Level 3
-            of 4 — avoid non-essential travel — and Ottawa describes the
-            current situation as tense, warning that it could escalate
-            quickly.
+            On December 28, 2026, a military strike took place in the
+            Port of Havana. Canada has raised its advice for Cuba to
+            Level 4 of 4 — avoid all travel — due to recent military
+            strikes and the possibility of further strikes.
           </p>
           <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink/90">
-            If you are in Cuba now: shelter in place and stay where you
-            are until the situation clears. All Canadian airlines have
-            suspended service to Cuba until further notice; international
-            airlines are still operating, but their flights may become
-            limited on short notice. The Embassy of Canada&apos;s ability
-            to provide consular services may also become limited,
-            particularly if the situation deteriorates further.
+            If you are in Cuba now, continue to shelter in place and
+            monitor developments closely. There were no international
+            commercial flights on December 28, 2026. Canada&apos;s
+            ability to provide consular services in Cuba is extremely
+            limited, and you should not rely on the Government of Canada
+            for evacuations or assisted departures. Consider leaving
+            when options become available.
           </p>
           <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink/90">
             Register with the Registration of Canadians Abroad service so
-            the Government of Canada can reach you with updates, and keep
-            these numbers handy:
+            the Government of Canada can reach you with updates, keep
+            your travel documents up to date and secure, and keep these
+            numbers handy:
           </p>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-ink/90">
             <li>

@@ -186,14 +186,18 @@ export default async function CountryPage({
               />
             </div>
             <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-muted">
-              Canada&apos;s official advice for Cuba is Level 3 of 4 —
-              avoid non-essential travel — because of the ongoing energy
-              and supply crisis. If you go anyway, three things are
-              non-negotiable: proof of medical insurance valid in Cuba
-              (an entry requirement that can be checked at the border),
-              the new eVisa in place of the old tourist card, and the
-              D&apos;Viajeros digital entry form, completed within 7 days
-              before arrival. The full country check is on this page.
+              We made this video when Canada&apos;s official advice for
+              Cuba was Level 3 of 4 — avoid non-essential travel —
+              because of the ongoing energy and supply crisis. Canada
+              has since raised Cuba to Level 4 of 4 — avoid all travel
+              (December 28, 2026), so follow the update at the top of
+              this page, not the advisory level in the video. The entry
+              basics the video covers still stand: proof of medical
+              insurance valid in Cuba (an entry requirement that can be
+              checked at the border), the new eVisa in place of the old
+              tourist card, and the D&apos;Viajeros digital entry form,
+              completed within 7 days before arrival. The full country
+              check is on this page.
             </p>
             <p className="mt-2 text-sm">
               <Link

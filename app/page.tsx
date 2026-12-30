@@ -255,6 +255,12 @@ export default function HomePage() {
                 <p className="mt-1 text-sm text-muted">
                   Level {c.advisoryLevel} of 4 — {ADVISORY_LABELS[c.advisoryLevel]}
                 </p>
+                {c.slug === "united-kingdom" && (
+                  <p className="mt-1 text-sm font-semibold text-ink/80">
+                    Most Canadians now need a UK ETA (£20) before they
+                    fly — who needs one and how to apply →
+                  </p>
+                )}
                 <span className="mt-2 inline-flex items-center gap-1.5 text-sm font-bold text-accent-dark">
                   Read the guide <IconArrowRight className="h-4 w-4" />
                 </span>

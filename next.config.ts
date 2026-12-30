@@ -17,6 +17,14 @@ const nextConfig: NextConfig = {
         destination: "/country/cuba",
         permanent: true,
       },
+      {
+        // Same pattern: "eta uk" / "uk eta" search results point at
+        // /destinations/united-kingdom, but the UK guide lives under
+        // /country — send visitors to the real page instead of a 404.
+        source: "/destinations/united-kingdom",
+        destination: "/country/united-kingdom",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,

@@ -25,9 +25,11 @@ export async function generateMetadata({
   const uk = slug === "united-kingdom";
   return {
     title: uk
-      ? `UK travel advisory for Canadians: travelling from Canada to the UK — travelrights.ca`
+      ? `UK ETA for Canadians: who needs one, the £20 cost and how to apply — travelrights.ca`
       : `${country.name} travel advisory for Canadians: Level ${country.advisoryLevel} of 4 — travelrights.ca`,
-    description: `Canada's official ${country.name} travel advisory: Level ${country.advisoryLevel} of 4 — ${ADVISORY_LABELS[country.advisoryLevel]}.${uk ? " Travelling from Canada to the UK: the ETA most Canadians now need." : ""} Entry requirements for Canadian passport holders, vaccination notes and the insurance angle. Checked ${CHECKED} against travel.gc.ca.`,
+    description: uk
+      ? `Canadians need a UK ETA before flying to the UK — airlines have refused boarding without one since February 2026. It costs £20, lasts 2 years, and you apply on the official UK ETA app or GOV.UK. Plus Canada's official UK advisory (Level 2 of 4) and entry rules, checked ${CHECKED} against travel.gc.ca.`
+      : `Canada's official ${country.name} travel advisory: Level ${country.advisoryLevel} of 4 — ${ADVISORY_LABELS[country.advisoryLevel]}. Entry requirements for Canadian passport holders, vaccination notes and the insurance angle. Checked ${CHECKED} against travel.gc.ca.`,
     alternates: { canonical: `/country/${country.slug}` },
   };
 }
@@ -56,7 +58,9 @@ export default async function CountryPage({
         </Link>
       </p>
       <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-deep">
-        {country.name} travel advisory for Canadians
+        {slug === "united-kingdom"
+          ? "UK ETA and travel advisory for Canadians"
+          : `${country.name} travel advisory for Canadians`}
       </h1>
       <p className="mt-2 max-w-2xl text-muted">
         {slug === "cuba" ? (
@@ -65,6 +69,18 @@ export default async function CountryPage({
             Avoid all travel. Caribbean · Advisory updated December 28,
             2026 at 15:07 ET against the Government of Canada&apos;s
             official travel advice.
+          </>
+        ) : slug === "united-kingdom" ? (
+          <>
+            Canada&apos;s official advisory for the United Kingdom is
+            Level 2 of 4 — Exercise a high degree of caution. But the
+            thing that actually stops Canadians at the airport is
+            paperwork: since February 2026, most Canadians must hold a
+            UK ETA before they travel, and airlines refuse boarding
+            without one. It costs £20, lasts 2 years, and takes minutes
+            on the official app — the full how-to is in the ETA section
+            below. Europe · Advisory checked {CHECKED} against the
+            Government of Canada&apos;s official travel advice.
           </>
         ) : (
           <>
@@ -102,6 +118,55 @@ export default async function CountryPage({
           on the official page before you travel.
         </p>
       </section>
+
+      {slug === "united-kingdom" && (
+        <section className="mt-6 rounded-2xl border border-line bg-white p-6 sm:p-7">
+          <h2 className="font-display text-2xl font-bold tracking-tight text-deep">
+            UK ETA for Canadians: who needs one, the £20 cost and how to
+            apply
+          </h2>
+          <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink/90">
+            Most Canadians must hold a UK Electronic Travel Authorisation
+            (ETA) before travelling to the UK. Since February 25, 2026
+            the requirement has been strictly enforced — airlines check
+            for it and refuse boarding without one. No ETA, no flight.
+          </p>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-ink/90">
+            <li>
+              <strong>Cost:</strong> £20 per person. Every traveller
+              needs their own ETA, including babies and children. The
+              fee is not refunded if an application is refused.
+            </li>
+            <li>
+              <strong>How long it lasts:</strong> 2 years, or until the
+              passport you applied with expires — whichever comes first.
+              You must travel on that same passport.
+            </li>
+            <li>
+              <strong>How to apply:</strong> only on the official UK ETA
+              app or on GOV.UK. Third-party sites charge more for the
+              same application — anything above £20 is markup.
+            </li>
+            <li>
+              <strong>When to apply:</strong> before you travel — a
+              decision usually arrives within a day, but allow at least
+              3 working days. Applying before you book is the safest
+              order.
+            </li>
+            <li>
+              <strong>Who does not need one:</strong> dual British or
+              Irish citizens are exempt and should travel on their
+              British or Irish passport. An ETA is permission to travel,
+              not a guarantee of entry — the border officer decides.
+            </li>
+          </ul>
+          <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink/90">
+            No visa is needed for visits of up to 6 months. The entry
+            section below covers the ETA alongside the rest of the UK
+            entry rules for Canadian passport holders.
+          </p>
+        </section>
+      )}
 
       {slug === "cuba" && (
         <section className="mt-6 rounded-2xl border-2 border-red-300 bg-white p-6 sm:p-7">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { FlightCompTool } from "@/components/FlightCompTool";
 
 export const metadata: Metadata = {
@@ -9,5 +10,21 @@ export const metadata: Metadata = {
 };
 
 export default function FlightCompensationPage() {
-  return <FlightCompTool />;
+  return (
+    <>
+      <FlightCompTool />
+      <p className="mx-auto mt-6 max-w-3xl px-4 text-[15px] leading-relaxed text-muted sm:px-6">
+        Flying to the UK on a claim — or just for the trip? Most
+        Canadians now need a{" "}
+        <Link
+          href="/country/united-kingdom"
+          className="font-bold text-accent-dark underline underline-offset-2 hover:text-deep"
+        >
+          UK ETA before they can board
+        </Link>{" "}
+        (£20, applied for on the official app or GOV.UK). No ETA, no
+        flight — check the UK guide before you book.
+      </p>
+    </>
+  );
 }

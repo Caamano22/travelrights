@@ -494,7 +494,7 @@ export const COUNTRIES: Country[] = [
     advisoryNote:
       "Exercise a high degree of caution, mainly for the terrorism threat in large cities. For most Canadian visitors the practical issue is paperwork, not safety: the ETA requirement is now strictly enforced.",
     entry: [
-      "Most Canadians must hold a UK Electronic Travel Authorisation (ETA) before travelling — apply on the official UK ETA app or GOV.UK site before you book, and beware overpriced copycat sites.",
+      "Most Canadians must hold a UK Electronic Travel Authorisation (ETA) before travelling — it costs £20 per person, and airlines have refused boarding without one since February 2026. Apply on the official UK ETA app or GOV.UK site before you book, and beware overpriced copycat sites charging more than £20.",
       "The ETA is valid for 2 years (or until your passport expires, if sooner) and you must travel on the same passport you applied with.",
       "No visa is needed for visits of up to 6 months. An ETA does not guarantee entry — the border officer decides.",
       "Dual British or Irish citizens are exempt and should travel on their British or Irish passport.",

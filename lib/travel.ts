@@ -428,7 +428,7 @@ export const COUNTRIES: Country[] = [
     advisoryLevel: 2,
     regionalAdvisories: true,
     advisoryNote:
-      "Exercise a high degree of caution, with stronger regional advisories for specific states. The resort corridors most Canadians visit are not the whole country — check the regional detail for where you are actually going.",
+      "Exercise a high degree of caution, with stronger regional advisories for specific states — for example, Canada says avoid non-essential travel to Nuevo León, though the whole Monterrey Metropolitan Area is excluded from that warning. The resort corridors most Canadians visit are not the whole country — check the regional detail for where you are actually going.",
     entry: [
       "No tourist visa is required for stays of up to 180 days.",
       "Entering by air, you complete the Multiple Digital Migratory Form (FMMD) online on arrival and get a passport stamp or e-gate receipt showing how many days you may stay. Download and keep the FMMD with you — it is your proof of legal status, and replacing it costs money and time.",
@@ -631,9 +631,9 @@ export const COUNTRIES: Country[] = [
     region: "Asia",
     advisoryLevel: 2,
     regionalAdvisories: true,
-    officialUpdated: "October 13, 2026",
+    officialUpdated: "December 9, 2026",
     advisoryNote:
-      "Exercise a high degree of caution due to ongoing political tensions and sporadic demonstrations in Bangkok and elsewhere in the country. Two areas carry Canada's strongest warning: avoid all travel within 50 km of the Cambodia border, and to the southern provinces of Narathiwat, Pattani, Yala and southern Songkhla.",
+      "Exercise a high degree of caution due to ongoing political tensions and sporadic demonstrations in Bangkok and elsewhere in the country. Two areas carry Canada's strongest warning: avoid all travel within 20 km of the Thailand-Cambodia border — the Trat Islands, including Koh Chang, are excluded from that warning — and to the southern provinces of Narathiwat, Pattani, Yala and southern Songkhla.",
     entry: [
       "No tourist visa is required for stays of up to 30 days — you receive a 30-day visa exemption on arrival, extendable at an immigration office for up to 30 more days at the officer's discretion.",
       "Your passport must be valid at least 6 months on entry.",
@@ -910,9 +910,9 @@ export const COUNTRIES: Country[] = [
     region: "Asia",
     advisoryLevel: 2,
     regionalAdvisories: true,
-    officialUpdated: "November 4, 2026",
+    officialUpdated: "December 4, 2026",
     advisoryNote:
-      "Exercise a high degree of caution due to political and social tensions and the threat of terrorism throughout the country. Canada says avoid non-essential travel to Indonesian Papua — except the Raja Ampat islands and the city of Sorong — because of regular violent incidents and kidnapping threats. One more warning from the official page: deaths from methanol-adulterated alcohol have occurred in tourist areas including Bali, Lombok and the Gili Islands.",
+      "Exercise a high degree of caution due to political and social tensions and the threat of terrorism throughout the country. Canada says avoid non-essential travel to all the provinces of Indonesian Papua — except the islands of the Raja Ampat Regency in Southwest Papua — because of regular violent incidents, threats made against foreigners by militant groups and the risk of kidnapping. One more warning from the official page: deaths from methanol-adulterated alcohol have occurred in tourist areas including Bali, Lombok and the Gili Islands.",
     entry: [
       "A tourist visa is required — with a regular Canadian passport, you may obtain one in advance or on arrival at select points of entry. A round-trip or onward ticket is required for all types of visas.",
       "Your passport must be valid for at least 6 months beyond the date of entry and contain at least one blank page.",
@@ -1025,9 +1025,9 @@ export const COUNTRIES: Country[] = [
     region: "South America",
     advisoryLevel: 2,
     regionalAdvisories: true,
-    officialUpdated: "November 2, 2026",
+    officialUpdated: "December 9, 2026",
     advisoryNote:
-      "Exercise a high degree of caution due to high levels of crime. The regional map is the real story: Canada says avoid all travel to a long list of border regions where illegal armed groups operate — including Arauca, much of Chocó and areas within 50 km of the Venezuela border — and avoid non-essential travel to several more departments.",
+      "Exercise a high degree of caution due to high levels of crime. The regional map is the real story: Canada says avoid all travel to a long list of border regions where illegal armed groups operate — including Arauca, much of Chocó and areas within 50 km of the Venezuela border — and avoid non-essential travel to several more departments and areas, including the city of Villavicencio in Meta (Caño Cristales is excluded from that warning).",
     entry: [
       "No tourist visa is required for stays of up to 90 days. The immigration officer sets your actual length of stay on arrival; stays can be extended to a maximum of 180 days per calendar year.",
       "Your passport must be valid for the duration of your stay.",
